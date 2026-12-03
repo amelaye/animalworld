@@ -40,9 +40,7 @@ mobs:register_mob("animalworld:kobra", {
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	stay_near = {
 		{
-			"default:jungletree", "default:junglegrass", "naturalbiomes:bamboo_leaves",
-			"naturalbiomes:bambooforest_groundgrass", "livingjungle::grass2",
-			"livingjungle::grass1", "livingjungle:alocasia", "livingjungle:flamingoflower"
+			"default:jungletree", "default:junglegrass",
 		}, 5
 	},
 	drops = {
@@ -71,7 +69,6 @@ mobs:register_mob("animalworld:kobra", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"mcl_core:water_source", "mcl_core:water_flowing"
 	},
 	floats = 0,
 })
@@ -82,17 +79,12 @@ if not mobs.custom_spawn_animalworld then
 		name = "animalworld:kobra",
 		nodes = {
 			"default:desert_sandstone", "default:desert_stone", "default:sandstone",
-			"default:dirt_with_rainforest_litter", "naturalbiomes:bambooforest_litter",
-			"mcl_core:dirt_with_grass", "ethereal:grove_dirt"
+			"default:dirt_with_rainforest_litter",
+			"ethereal:grove_dirt"
 		}, 
 		neighbors = {
-			"mcl_flowers:tallgrass", "mcl_core:jungletree", "mcl_core:jungleleaves",
-			"mcl_trees:leaves_jungle", "mcl_trees:leaves_mangrove", "default:junglegrass",
-			"livingdesert:date_palm_leaves", "livingdesert:yucca", "default:dry_shrub",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4",
-			"naturalbiomes:bambooforest_groundgrass",
-			"naturalbiomes:bambooforest_groundgrass2"
+			"default:junglegrass",
+			"default:dry_shrub",
 		},
 		min_light = 0,
 		interval = 60,

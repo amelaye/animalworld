@@ -34,9 +34,7 @@ mobs:register_mob("animalworld:spidermale", {
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	stay_near = {
 		{
-			"livingcaves:spiderweb", "livingcaves:spiderweb2", "livingcaves:spiderweb3",
-			"livingcaves:spiderweb4", "livingcaves:spiderweb5", "livingcaves:spiderweb6",
-			"livingcaves:spiderweb7", "livingcaves:spiderweb8", "livingcaves:spiderweb9"
+			"xdecor:cobweb"
 		}, 3
 	},
 	drops = {
@@ -67,16 +65,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:spidermale",
 		nodes = {
-			"default:dry_dirt_with_dry_grass", "mcl_core:dirt_with_grass",
-			"default:dirt_with_rainforest_litter"; "naturalbiomes:savannalitter",
-			"livingjungle:jungleground", "livingjungle:leafyjungleground"
+			"default:dry_dirt_with_dry_grass",
+			"default:dirt_with_rainforest_litter";
 		},
 		neighbors = {
-			"group:grass", "mcl_flowers:tallgrass", "group:normal_grass",
-			"naturalbiomes:savanna_flowergrass", "naturalbiomes:savanna_grass",
-			"naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3",
-			"naturalbiomes:savannagrass", "livingjungle::grass2", "livingjungle::grass1",
-			"livingjungle:alocasia", "livingjungle:flamingoflower"
+			"group:grass", "group:normal_grass",
 		}, 
 		min_light = 0,
 		interval = 60,

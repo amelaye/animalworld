@@ -36,9 +36,7 @@ mobs:register_mob("animalworld:spider", {
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	stay_near = {
 		{
-			"livingcaves:spiderweb", "livingcaves:spiderweb2", "livingcaves:spiderweb3",
-			"livingcaves:spiderweb4", "livingcaves:spiderweb5", "livingcaves:spiderweb6",
-			"livingcaves:spiderweb7", "livingcaves:spiderweb8", "livingcaves:spiderweb9"
+			"xdecor:cobweb"
 		}, 3
 	},
 	drops = {
@@ -73,7 +71,6 @@ if not mobs.custom_spawn_animalworld then
 		name = "animalworld:spider",
 		nodes = {
 			"default:stone", "default:desert_stone", "default:sandstone",
-			"mcl_core:stone", "mcl_core:granite"
 		},
 		min_light = 0,
 		interval = 60,

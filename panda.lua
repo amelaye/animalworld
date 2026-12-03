@@ -32,8 +32,7 @@ mobs:register_mob("animalworld:panda", {
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	stay_near = {
 		{
-			"naturalbiomes:bamboo_leaves", "naturalbiomes:bambooforest_groundgrass",
-			"mcl_bamboo:bamboo", "mcl_trees:tree_cherry_blossom"
+			"ethereal:bamboo", "ethereal:bamboo_leaves"
 		}, 5
 	},
 	drops = {
@@ -71,13 +70,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:panda",
 		nodes = {
-			"naturalbiomes:bambooforest_litter", "mcl_core:dirt_with_grass",
 			"ethereal:bamboo_dirt"
 		},
 		neighbors = {
-			"naturalbiomes:bambooforest_groundgrass", "mcl_bamboo:bamboo",
-			"mcl_trees:tree_jungle", "mcl_trees:tree_cherry_blossom",
-			"naturalbiomes:bambooforest_groundgrass2", "naturalbiomes:bamboo_leaves",
 			"ethereal:bamboo", "ethereal:bamboo_leaves", "default:grass_2",
 			"default:grass_3", "default:grass_4", "default:grass_5"
 		},

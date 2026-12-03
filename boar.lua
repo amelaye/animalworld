@@ -31,19 +31,16 @@ mobs:register_mob("animalworld:boar", {
 	pushable = true,
 	stay_near = {
 		{
-			"people:feeder", "default:fern_1", "default:fern_2", "marinara:reed_bundle",
-			"naturalbiomes:reed_bundle", "farming:straw"
+			"default:fern_1", "default:fern_2",
+			"farming:straw"
 		}, 5
 	},
 	follow = {
-		"default:apple", "mcl_farming:beetroot_item", "mcl_farming:carrot_item",
-		"mcl_farming:melon_item", "mcl_farming:potato_item", "mcl_farming:pumpkin_item",
-		"mcl_farming:wheat_item", "mcl_farming:sweet_berry", "mcl_farming:mushroom_red",
-		"mcl_farming:mushroom_brown", "farming:potato", "ethereal:banana_bread",
+		"default:apple",
+		"farming:potato", "ethereal:banana_bread",
 		"farming:melon_slice", "farming:carrot", "farming:seed_rice", "farming:corn",
-		"naturalbiomes:hazelnut", "livingfloatlands:giantforest_oaknut",
 		"farming:corn_cob", "farming:seed_barley", "farming:seed_oat",
-		"farming:pumpkin_8", "livingfloatlands:giantforest_oaknut",
+		"farming:pumpkin_8",
 		"farming:baked_potato", "farming:sunflower_bread", "farming:pumpkin_bread",
 		"farming:bread_multigrain", "farming:spanish_potatoes"
 	},
@@ -85,7 +82,7 @@ mobs:register_mob("animalworld:boar", {
 
 
 local spawn_on = {
-	"mcl_core:podzol", "mcl_core:dirt_with_grass", "default:dirt_with_coniferous_litter"
+	"default:dirt_with_coniferous_litter"
 }
 
 if minetest.get_mapgen_setting("mg_name") ~= "v6" then
@@ -103,8 +100,7 @@ if not mobs.custom_spawn_animal then
 		name = "animalworld:boar",
 		nodes = spawn_on,
 		neighbors = {
-			"default:fern_1", "default:fern_2", "mcl_flowers:double:fern",
-			"mcl_flowers:fern"
+			"default:fern_1", "default:fern_2",
 		},
 		min_light = 0,
 		interval = 60,

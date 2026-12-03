@@ -56,7 +56,7 @@ mobs:register_mob("animalworld:leopardseal", {
 	},
 	fly_in = {
 		"default:water_source", "default:water_flowing", "default:river_water_flowing",
-		"default:river_water_source", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_source",
 	},
 	floats = 0,
 	view_range = 10,
@@ -67,9 +67,9 @@ mobs:register_mob("animalworld:leopardseal", {
 if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:leopardseal",
-		nodes = {"default:ice", "default:snowblock", "mcl_core:ice", "mcl_core:snow"},
+		nodes = {"default:ice", "default:snowblock"},
 		neighbors = {
-			"default:water_source", "mcl_core:water_source", "mcl_core:water_flowing"
+			"default:water_source",
 		},
 		min_light = 0,
 		interval = 60,

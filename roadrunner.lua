@@ -32,22 +32,14 @@ mobs:register_mob("animalworld:roadrunner", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 3,
 	stay_near = {
 		{
-			"livingdesert:date_palm_leaves", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4"
+			"default:dry_shrub",
 		}, 5
 	},
 	drops = {
@@ -79,10 +71,10 @@ mobs:register_mob("animalworld:roadrunner", {
 	fly_in = {"air"},
 	floats = 0,
 	follow = {
-		"fishing:bait:worm", "farming:seed_wheat", "farming:seed_rice",
-		"farming:seed_oat", "ethereal:pine_nuts", "ethereal:worm", "fishing:bait:worm",
-		"bees:frame_full", "animalworld:ant", "animalworld:termite",
-		"livingdesert:figcactus_fruit", "animalworld:cockroach"
+		"farming:seed_wheat", "farming:seed_rice",
+		"farming:seed_oat", "ethereal:pine_nuts", "ethereal:worm",
+		"animalworld:ant", "animalworld:termite",
+		"animalworld:cockroach"
 	},
 	view_range = 7,
 
@@ -98,10 +90,9 @@ mobs:register_mob("animalworld:roadrunner", {
 if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:roadrunner",
-		nodes = {"default:sand", "mcl_core:sand", "mcl_core:redsand"}, 
+		nodes = {"default:sand"},
 		neighbors = {
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:euphoriba_trunk",
-			"mcl_core:deadbush", "mcl_core:cactus"
+			"default:dry_shrub",
 		},
 		min_light = 0,
 		interval = 30,

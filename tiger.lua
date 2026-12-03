@@ -40,9 +40,7 @@ mobs:register_mob("animalworld:tiger", {
 	fear_height = 4,
 	stay_near = {
 		{
-			"default:jungletree", "default:junglegrass", "naturalbiomes:bamboo_leaves",
-			"naturalbiomes:bambooforest_groundgrass", "livingjungle::grass2",
-			"livingjungle::grass1", "livingjungle:alocasia", "livingjungle:flamingoflower"
+			"default:jungletree", "default:junglegrass",
 		}, 6
 	},
 	animation = {
@@ -67,16 +65,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:tiger",
 		nodes = {
-			"mcl_core:podzol", "mcl_core:dirt_with_grass",
 			"default:dirt_with_rainforest_litter", "ethereal:green_dirt",
-			"ethereal:grove_dirt", "naturalbiomes:bambooforest_litter"
+			"ethereal:grove_dirt",
 		},
 		neighbors = {
-			"default:jungleleaves", "mcl_core:jungletree", "mcl_trees:tree_jungle",
-			"mcl_core:jungleleaves", "mcl_trees:leaves_jungle",
-			"mcl_trees:leaves_mangrove", "group:grass", "group:normal_grass",
-			"naturalbiomes:bambooforest_groundgrass",
-			"naturalbiomes:bambooforest_groundgrass2"
+			"default:jungleleaves",
+			"group:grass", "group:normal_grass",
 		},
 		min_light = 0,
 		interval = 60,

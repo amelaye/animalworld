@@ -65,9 +65,7 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:owl",
 		nodes = {
-			"default:pine_needles", "naturalbiomes:pine_leaves",
-			"naturalbiomes:alppine1_leaves", "naturalbiomes:birch_leaves",
-			"mcl_core:podzol"
+			"default:pine_needles",
 		},
 		min_light = 0,
 		interval = 60,

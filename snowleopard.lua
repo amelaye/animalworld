@@ -71,12 +71,10 @@ if not mobs.custom_spawn_animalworld then
 		name = "animalworld:snowleopard",
 		nodes = {
 			"default:snowblock", "default:dirt_with_snow", "default:permafrost",
-			"default:stone", "mcl_core:snow"
+			"default:stone",
 		},
 		neighbors = {
-			"mcl_flowers:double:fern", "mcl_flowers:fern", "mcl_flowers:tallgrass",
-			"mcl_farming:sweet_berry_bush_3", "mcl_core:sprucetree",
-			"mcl_trees:tree_spruce", "mcl_trees:leaves_spruce", "default:pine_needles",
+			"default:pine_needles",
 			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
 			"animalworld:animalworld_tundrashrub3",

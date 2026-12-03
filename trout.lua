@@ -30,21 +30,15 @@ mobs:register_mob("animalworld:trout", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 0,
 	stay_near = {
 		{
-			"marinara:sand_with_alage", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay"
 		}, 5
 	},
 	drops = {
@@ -72,13 +66,12 @@ mobs:register_mob("animalworld:trout", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"mcl_core:water_source", "mcl_core:water_flowing"
 	},
 	floats = 0,
 	follow = {
-		"mobs:meat_raw", "animalworld:ant", "ethereal:worm", "fishing:bait_worm",
-		"water_life:meat_raw", "xocean:fish_edible", "animalworld:fishfood",
-		"animalworld:cockroach", "bees:frame_full", "animalworld:fishfood",
+		"mobs:meat_raw", "animalworld:ant", "ethereal:worm",
+		"xocean:fish_edible", "animalworld:fishfood",
+		"animalworld:cockroach", "animalworld:fishfood",
 		"animalworld:ant", "animalworld:termite", "animalworld:bugice",
 		"animalworld:termitequeen", "animalworld:notoptera", "animalworld:anteggs_raw"
 	},
@@ -97,15 +90,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:trout",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "default:river_water_source",
-			"mcl_core:water_source", "mcl_core:water_flowing"
+			"default:water_source", "default:river_water_source",
 		},
 		neighbors = {
-			"marinara:sand_with_alage", "mcl_flowers:waterlily",
-			"mcl_ocean:seagrass:sand",  "mcl_ocean:seagrass_gravel",
-			"marinara:sand_with_seagrass", "default:sand_with_kelp",
-			"marinara:sand_with_kelp", "marinara:reed_root", "flowers:waterlily_waving",
-			"naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving",
+			"default:clay"
 		},
 		min_light = 14,
 		interval = 60,

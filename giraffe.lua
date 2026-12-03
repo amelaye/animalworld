@@ -31,13 +31,6 @@ mobs:register_mob("animalworld:giraffe", {
 	jump_height = 6,
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	do_custom = animalworld.respect_fences, -- no landing on fences after a jump
-	stay_near = {
-		{
-			"naturalbiomes:savanna_flowergrass", "naturalbiomes:savanna_grass",
-			"naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3",
-			"naturalbiomes:savannagrass"
-		}, 6
-	},
 	drops = {
 		{name = "mobs:meat_raw", chance = 1, min = 1, max = 1},
 		{name = "mobs:leather", chance = 1, min = 0, max = 2},
@@ -69,13 +62,11 @@ mobs:register_mob("animalworld:giraffe", {
 		die_rotate = true,
 	},
 	follow = {
-		"default:apple", "mcl_trees:leaves_oak", "mcl_trees:leaves_dark_oak",
-		"mcl_core:leaves", "mcl_core:birchleaves", "mcl_core:darkleaves",
-		"mcl_core:spruceleaves", "default:dry_dirt_with_dry_grass",
-		"mcl_trees:leaves_oak", "mcl_trees:leaves_dark_oak", "farming:seed_wheat",
-		"default:junglegrass", "farming:seed_oat", "naturalbiomes:savannagrass",
-		"naturalbiomes:savannagrassmall", "naturalbiomes:savanna_flowergrass",
-		"default:acacia_leaves", "naturalbiomes:acacia_leaves"
+		"default:apple",
+		"default:dry_dirt_with_dry_grass",
+		"farming:seed_wheat",
+		"default:junglegrass", "farming:seed_oat",
+		"default:acacia_leaves",
 	},
 	view_range = 10,
 	replace_rate = 10,
@@ -95,13 +86,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:giraffe",
 		nodes = {
-			"naturalbiomes:savannalitter", "mcl_core:dirt_with_grass",
 			"default:dirt_with_rainforest_litter", "ethereal:grove_dirt",
-			"mcl_core:podzol",
 			"default:dry_dirt_with_dry_grass"
 		},
 		neighbors = {
-			"naturalbiomes:acacia_trunk", "mcl_core:acaciatree", "mcl_trees:tree_acacia",
 			"default:acacia_tree", "default:acacia_bush_stem"
 		},
 		min_light = 0,
@@ -117,7 +105,7 @@ if not mobs.custom_spawn_animalworld then
 			local nods = minetest.find_nodes_in_area_under_air(
 				{x = pos.x - 4, y = pos.y - 3, z = pos.z - 4},
 				{x = pos.x + 4, y = pos.y + 3, z = pos.z + 4},
-				{"naturalbiomes:savannalitter", "default:dry_dirt_with_dry_grass"})
+				{"default:dry_dirt_with_dry_grass"})
 
 			if nods and #nods > 0 then
 

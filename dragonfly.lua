@@ -30,14 +30,6 @@ mobs:register_mob("animalworld:dragonfly", {
 	jump_height = 6,
 	stepheight = 3,
 	fly = true,
-	stay_near = {
-		{
-			"naturalbiomes:alderswamp_reed3", "mcl_core:reeds",
-			"naturalbiomes:alderswamp_reed2", "naturalbiomes:alderswamp_reed",
-			"naturalbiomes:alderswamp_yellowflower", "naturalbiomes:waterlily",
-			"marinara:reed_root"
-		}, 4
-	},
 	water_damage = 0, -- insects float out of water instead of drowning
 	do_custom = animalworld.avoid_water, -- and keep away from it
 	lava_damage = 4,
@@ -74,7 +66,7 @@ if not mobs.custom_spawn_animalworld then
 		name = "animalworld:dragonfly",
 		nodes = {"air"},
 		neighbors = {
-			"flowers:waterlily_waving", "mcl_core:reeds", "mcl_flowers:waterlily"
+			"flowers:waterlily_waving",
 		},
 		min_light = 0,
 		interval = 30,

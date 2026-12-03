@@ -28,25 +28,12 @@ mobs:register_mob("animalworld:clamydosaurus", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 6,
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
-	stay_near = {
-		{
-			"naturalbiomes:outback_rock", "mcl_core:deadbush", "mcl_core:cactus",
-			"naturalbiomes:outback_trunk", "naturalbiomes:outback_bush_leaves",
-			"livingdesert:cactus", "livingdesert:cactus3", "livingdesert:cactus2",
-			"livingdesert:cactus4"
-		}, 5
-	},
 	drops = {
 		{name = "mobs:meat_raw", chance = 1, min = 1, max = 1},
 		{name = "mobs:leather", chance = 1, min = 0, max = 2},
@@ -74,11 +61,11 @@ mobs:register_mob("animalworld:clamydosaurus", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 0,
 	follow = {
-		"animalworld:cockroach", "bees:frame_full", "animalworld:fishfood",
+		"animalworld:cockroach", "animalworld:fishfood",
 		"animalworld:ant", "animalworld:termite", "animalworld:bugice",
 		"animalworld:termitequeen", "animalworld:notoptera", "animalworld:anteggs_raw"
 	},
@@ -97,13 +84,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:clamydosaurus",
 		nodes = {
-			"default:sand", "default:desert_sand", "naturalbiomes:outback_litter",
-			"mcl_core:sand", "mcl_core:redsand",
+			"default:sand", "default:desert_sand",
 			"default:dry_dirt_with_dry_grass"
 		}, 
 		neighbors = {
-			"naturalbiomes:outback_rock", "naturalbiomes:outback_trunk",
-			"naturalbiomes:outback_bush_leaves", "mcl_core:deadbush", "mcl_core:cactus",
 			"default:acacia_tree", "default:acacia_bush_stem", "default:dry_shrub",
 			"default:cactus", "ethereal:barrel_cactus"
 		},

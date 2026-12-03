@@ -32,13 +32,6 @@ mobs:register_mob("animalworld:indianrhino", {
 	jump_height = 6,
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	do_custom = animalworld.respect_fences, -- no landing on fences after a jump
-	stay_near = {
-		{
-			"naturalbiomes:savanna_flowergrass", "naturalbiomes:savanna_grass",
-			"naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3",
-			"naturalbiomes:savannagrass"
-		}, 6
-	},
 	drops = {
 		{name = "mobs:meat_raw", chance = 1, min = 1, max = 1},
 		{name = "mobs:leather", chance = 1, min = 0, max = 2},
@@ -65,30 +58,17 @@ mobs:register_mob("animalworld:indianrhino", {
 		die_rotate = true,
 	},
 	follow = {
-		"default:apple", "mcl_flowers:tallgrass", "mcl_core:deadbush",
-		"mcl_bamboo:bamboo", "default:dry_dirt_with_dry_grass", "farming:seed_wheat",
-		"default:junglegrass", "farming:seed_oat", "naturalbiomes:savannagrass",
-		"naturalbiomes:savannagrassmall", "naturalbiomes:savanna_flowergrass",
+		"default:apple",
+		"default:dry_dirt_with_dry_grass", "farming:seed_wheat",
+		"default:junglegrass", "farming:seed_oat",
 		"default:dry_grass_1", "default:dry_grass_2", "default:dry_grass_3",
 		"default:grass_1", "default:grass_2", "default:grass_3", "default:grass_4",
 		"default:grass_5", "default:marram_grass_1", "default:marram_grass_2",
 		"default:marram_grass_3", "default:coldsteppe_grass_1",
 		"default:coldsteppe_grass_2", "default:coldsteppe_grass_3",
 		"default:coldsteppe_grass_4", "default:coldsteppe_grass_5",
-		"default:coldsteppe_grass_6", "naturalbiomes:savanna_grass1",
-		"naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3",
-		"naturalbiomes:outback_grass1", "naturalbiomes:outback_grass2",
-		"naturalbiomes:outback_grass3", "naturalbiomes:outback_grass4",
-		"naturalbiomes:outback_grass5", "naturalbiomes:outback_grass6",
-		"naturalbiomes:med_grass1", "naturalbiomes:med_grass2",
-		"naturalbiomes:heath_grass1", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:alpine_grass1",
-		"naturalbiomes:alpine_grass2", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:", "naturalbiomes:",
-		"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-		"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4",
-		"naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6",
-		"naturalbiomes:bushland_grass7", "group:grass", "group:normal_grass"
+		"default:coldsteppe_grass_6",
+		"group:grass", "group:normal_grass"
 	},
 	view_range = 10,
 	replace_rate = 10,
@@ -108,14 +88,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:indianrhino",
 		nodes = {
-			"naturalbiomes:savannalitter", "mcl_core:dirt_with_grass",
 			"default:dirt_with_rainforest_litter", "ethereal:grove_dirt",
 			"default:dry_dirt_with_dry_grass"
 		},
 		neighbors = {
-			"naturalbiomes:savanna_grass1", "naturalbiomes:savanna_grass2",
-			"naturalbiomes:savanna_grass3", "mcl_core:acaciatree",
-			"mcl_trees:tree_acacia", "mcl_trees:leaves_acacia", "mcl_core:acacialeaves",
 			"default:junglegrass", "default:acacia_tree", "default:acacia_bush_stem",
 			"default:dry_grass_4", "default:dry_grass_5"
 		},

@@ -355,20 +355,16 @@ local diets = {
 		"farming:cabbage", "farming:lettuce", "farming:beetroot", "farming:cucumber",
 		"farming:melon_slice", "farming:pumpkin_slice", "farming:blueberries",
 		"farming:raspberries", "farming:blackberry", "farming:grapes", "farming:sugar",
-		"farming:bread", "mcl_farming:wheat_item", "mcl_farming:carrot_item",
-		"mcl_farming:potato_item", "mcl_farming:beetroot_item", "mcl_farming:melon_item",
-		"mcl_farming:sweet_berry"
+		"farming:bread",
 	},
 	meat = { -- raw meat
 		"mobs:meat_raw", "mobs:pork_raw", "mobs:mutton_raw", "mobs:chicken_raw", "mobs:rabbit_raw",
 		"animalworld:pork_raw", "animalworld:rabbit_raw", "animalworld:chicken_raw",
-		"animalworld:raw_athropod", "mcl_mobitems:beef", "mcl_mobitems:porkchop",
-		"mcl_mobitems:mutton", "mcl_mobitems:chicken", "mcl_mobitems:rabbit"
+		"animalworld:raw_athropod",
 	},
 	fish = { -- raw fish and seafood (group: every ethereal fish)
 		"group:food_fish_raw", "animalworld:rawfish", "animalworld:rawmollusk",
-		"animalworld:whalemeat_raw", "xocean:fish_edible", "mcl_fishing:fish_raw",
-		"mcl_fishing:salmon_raw"
+		"animalworld:whalemeat_raw", "xocean:fish_edible",
 	}
 }
 

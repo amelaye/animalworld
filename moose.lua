@@ -33,30 +33,22 @@ mobs:register_mob("animalworld:moose", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "animalworld:wolf",
-		"animalworld:panda", "animalworld:stingray", "marinaramobs:jellyfish",
-		"marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
+		"animalworld:panda", "animalworld:stingray",
 	},
 	jump_height = 3,
 	pushable = true,
 	stay_near = {
 		{
-			"default:tree", "mcl_flowers:double:fern", "mcl_flowers:fern",
-			"mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
-			"default:fern_1", "default:fern_2", "marinara:reed_bundle",
-			"naturalbiomes:reed_bundle", "default:leaves"
+			"default:tree",
+			"default:fern_1", "default:fern_2",
+			"default:leaves"
 		}, 6
 	},
 	follow = {
-		"default:apple", "mcl_farming:beetroot_item", "mcl_farming:carrot_item",
-		"mcl_farming:melon_item", "mcl_farming:potato_item", "mcl_farming:pumpkin_item",
-		"mcl_farming:wheat_item", "mcl_farming:sweet_berry", "farming:potato",
+		"default:apple",
+		"farming:potato",
 		"farming:melon_slice", "farming:cucumber", "farming:cabbage", "farming:lettuce",
 		"farming:bread", "default:dry_grass_1", "default:dry_grass_2",
 		"default:dry_grass_3", "default:grass_1", "default:grass_2", "default:grass_3",
@@ -64,20 +56,8 @@ mobs:register_mob("animalworld:moose", {
 		"default:marram_grass_2", "default:marram_grass_3", "default:coldsteppe_grass_1",
 		"default:coldsteppe_grass_2", "default:coldsteppe_grass_3",
 		"default:coldsteppe_grass_4", "default:coldsteppe_grass_5",
-		"default:coldsteppe_grass_6", "naturalbiomes:savanna_grass1",
-		"naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3",
-		"naturalbiomes:outback_grass1", "naturalbiomes:outback_grass2",
-		"naturalbiomes:outback_grass3", "naturalbiomes:outback_grass4",
-		"naturalbiomes:outback_grass5", "naturalbiomes:outback_grass6",
-		"naturalbiomes:med_grass1", "naturalbiomes:med_grass2",
-		"naturalbiomes:heath_grass1", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:alpine_grass1",
-		"naturalbiomes:alpine_grass2", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:", "naturalbiomes:",
-		"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-		"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4",
-		"naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6",
-		"naturalbiomes:bushland_grass7", "group:grass", "group:normal_grass"
+		"default:coldsteppe_grass_6",
+		"group:grass", "group:normal_grass"
 	},
 	view_range = 10,
 	drops = {
@@ -121,15 +101,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:moose",
 		nodes = {
-			"mcl_core:dirt_with_grass", "default:dirt_with_grass",
-			"default:dirt_with_coniferous_litter", "mcl_core:dirt_with_grass",
-			"mcl_core:podzol"
+			"default:dirt_with_grass",
+			"default:dirt_with_coniferous_litter",
 		},
 		neighbors = {
 			"group:grass", "group:normal_grass", "default:fern_1", "default:fern_2",
-			"mcl_flowers:double:fern", "mcl_flowers:fern", "mcl_flowers:tallgrass",
-			"mcl_farming:sweet_berry_bush_3", "mcl_core:sprucetree",
-			"mcl_trees:tree_spruce", "mcl_trees:leaves_spruce"
 		}, 
 		min_light = 0,
 		interval = 60,

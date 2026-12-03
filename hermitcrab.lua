@@ -33,29 +33,17 @@ mobs:register_mob("animalworld:hermitcrab", {
 	walk_velocity = 0.4,
 	run_velocity = 0.6,
 	runaway = true,
-	stay_near = {
-		{
-			"naturalbiomes:palmbeach_grass1", "naturalbiomes:palmbeach_grass2",
-			"naturalbiomes:palm_trunk", "naturalbiomes:beach_bush_leaves"
-		}, 5
-	},
 	jump_height = 3,
 	floats = 0,
 	pushable = true,
 	follow = {
-		"default:apple", "mcl_flowers:tallgrass", "mcl_mobitems:chicken",
-		"mcl_fishing:pufferfish_raw", "mcl_mobitems:rotten_flesh", "mcl_mobitems:mutton",
-		"mcl_mobitems:beef", "mcl_mobitems:porkchop", "mcl_mobitems:rabbit",
-		"mcl_core:deadbush", "mcl_bamboo:bamboo",  "default:dry_dirt_with_dry_grass",
+		"default:apple",
+		"default:dry_dirt_with_dry_grass",
 		"farming:seed_wheat", "default:junglegrass", "farming:seed_oat", "default:kelp",
 		"seaweed", "xocean:kelp", "default:grass", "farming:cucumber", "farming:cabbage",
 		"xocean:seagrass", "farming:lettuce", "default:junglegrass",
-		"animalworld:rawfish", "mobs_fish:tropical", "mobs:clownfish_raw",
-		"mobs:bluefish_raw", "fishing:bait_worm", "fishing:clownfish_raw",
-		"fishing:bluewhite_raw", "fishing:exoticfish_raw", "fishing:fish_raw",
-		"fishing:carp_raw", "fishing:perch_raw", "water_life:meat_raw",
-		"fishing:shark_raw", "fishing:pike_raw", "naturalbiomes:coconut",
-		"naturalbiomes:banana"
+		"animalworld:rawfish", "mobs:clownfish_raw",
+		"mobs:bluefish_raw",
 	},
 	view_range = 5,
 	drops = {
@@ -94,12 +82,8 @@ mobs:register_mob("animalworld:hermitcrab", {
 if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:hermitcrab",
-		nodes = {"naturalbiomes:palmbeach_sand", "mcl_core:sand", "default:sand"},
+		nodes = {"default:sand"},
 		neighbors = {
-			"naturalbiomes:palmbeach_grass1", "naturalbiomes:palmbeach_grass2",
-			"naturalbiomes:palmbeach_grass3", "mcl_core:deadbush", "mcl_core:cactus",
-			"mcl_core:jungletree", "mcl_core:jungleleaves", "mcl_trees:leaves_jungle",
-			"mcl_trees:leaves_mangrove",
 			"default:marram_grass_1", "default:marram_grass_2", "default:marram_grass_3",
 			"ethereal:palm_trunk", "ethereal:palmleaves"
 		},

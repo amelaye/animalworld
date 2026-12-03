@@ -33,7 +33,7 @@ mobs:register_mob("animalworld:divingbeetle", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 0,
 	fly = true,
@@ -45,10 +45,8 @@ mobs:register_mob("animalworld:divingbeetle", {
 	fear_height = 2,
 	stay_near = {
 		{
-			"marinara:sand_with_alage", "mcl_flowers:waterlily",
-			"mcl_ocean:seagrass:sand", "mcl_core:reeds", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay"
 		}, 4
 	},
 	animation = {
@@ -71,10 +69,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:divingbeetle",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "default:river_water_source",
-			"mcl_core:water_source", "mcl_core:water_flowing"
+			"default:water_source", "default:river_water_source",
 		},
-		neighbors = {"default:papyrus", "mcl_core:reeds"},
+		neighbors = {"default:papyrus"},
 		min_light = 0,
 		interval = 30,
 		active_object_count = 2,

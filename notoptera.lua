@@ -30,27 +30,22 @@ mobs:register_mob("animalworld:notoptera", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 6,
 	pushable = true,
 	stay_near = {
 		{
-			"default:pine_needles", "mcl_flowers:double:fern", "mcl_flowers:tallgrass",
+			"default:pine_needles",
 			"animalworld:animalworld_tundrashrub5", "animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2", "animalworld:animalworld_tundrashrub3",
 			"animalworld:animalworld_tundrashrub4"
 		}, 4
 	},
 	follow = {
-		"default:junglegrass", "mcl_flowers:tallgrass", "default:dry_shrub",
+		"default:junglegrass", "default:dry_shrub",
 		"default:blueberry_bush_leaves", "default:grass", "farming:cabbage_6",
 		"farming:lettuce_5", "farming:beetroot_5", "flowers:dandelion_yellow"
 	},
@@ -91,9 +86,9 @@ mobs:register_mob("animalworld:notoptera", {
 if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:notoptera",
-		nodes = {"default:permafrost", "default:permafrost_with_moss", "mcl_core:snow"},
+		nodes = {"default:permafrost", "default:permafrost_with_moss"},
 		neighbors = {
-			"animalworld:animalworld_tundrashrub1", "mcl_core:sprucetree",
+			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
 			"animalworld:animalworld_tundrashrub3",
 			"animalworld:animalworld_tundrashrub4"

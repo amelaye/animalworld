@@ -29,22 +29,15 @@ mobs:register_mob("animalworld:reindeer", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 3,
 	pushable = true,
 	stay_near = {
 		{
-			"default:pine_needles", "mcl_flowers:double:fern", "mcl_flowers:fern",
-			"mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
+			"default:pine_needles",
 			"animalworld:animalworld_tundrashrub5",
 			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
@@ -53,9 +46,9 @@ mobs:register_mob("animalworld:reindeer", {
 		}, 6
 	},
 	follow = {
-		"default:apple", "mcl_flowers:tallgrass", "mcl_core:deadbush",
-		"mcl_bamboo:bamboo", "default:permafrost_with_moss", "ethereal:snowygrass",
-		"ethereal:crystalgrass", "livingdesert:coldsteppe_grass1"
+		"default:apple",
+		"default:permafrost_with_moss", "ethereal:snowygrass",
+		"ethereal:crystalgrass",
 	},
 	view_range = 10,
 	drops = {
@@ -94,12 +87,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:reindeer",
 		nodes = {
-			"default:dirt_with_snow", "mcl_core:snow", "default:permafrost_with_moss",
-			"ethereal:crystal_dirt", "livingdesert:coldsteppe_ground3",
-			"livingdesert:coldsteppe_ground4"
+			"default:dirt_with_snow", "default:permafrost_with_moss",
+			"ethereal:crystal_dirt",
 		},
 		neighbors = {
-			"default:pine_tree", "mcl_core:sprucetree",
+			"default:pine_tree",
 			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
 			"animalworld:animalworld_tundrashrub3",
@@ -119,8 +111,8 @@ if not mobs.custom_spawn_animalworld then
 				{x = pos.x - 4, y = pos.y - 3, z = pos.z - 4},
 				{x = pos.x + 4, y = pos.y + 3, z = pos.z + 4}, {
 					"default:dirt_with_snow", "default:permafrost_with_moss",
-					"ethereal:crystal_dirt", "livingdesert:coldsteppe_ground3",
-					"livingdesert:coldsteppe_ground4"})
+					"ethereal:crystal_dirt",
+					})
 
 			if nods and #nods > 0 then
 

@@ -33,19 +33,16 @@ mobs:register_mob("animalworld:iguana", {
 	jump_height = 4, -- hops up 1-node steps (stepheight is only 0.6)
 	pushable = true,
 	follow = {
-		"ethereal:banana_single", "mcl_farming:beetroot_item", "mcl_farming:carrot_item",
-		"mcl_farming:melon_item", "mcl_farming:potato_item", "mcl_farming:pumpkin_item",
-		"mcl_farming:wheat_item", "mcl_farming:sweet_berry", "farming:corn_cob",
+		"ethereal:banana_single",
+		"farming:corn_cob",
 		"farming:cabbage", "default:apple", "farming:cabbage", "farming:carrot",
 		"farming:cucumber", "farming:grapes", "farming:pineapple", "ethereal:orange",
-		"ethereal:coconut", "ethereal:coconut_slice", "livingdesert:date_palm_fruits",
-		"livingdesert:figcactus_fruit", "farming:melon_8", "farming:pumpkin_8",
-		"ethereal:strawberry", "farming:blackberry", "naturalbiomes:blackberry",
-		"naturalbiomes:cowberry", "naturalbiomes:banana", "naturalbiomes:banana_bunch",
-		"farming:blueberries", "ethereal:orange", "livingdesert:figcactus_fruit",
-		"livingfloatlands:paleojungle_clubmoss_fruit", "ethereal:banana",
-		"livingdesert:date_palm_fruits", "farming:melon_slice", "naturalbiomes:wildrose",
-		"naturalbiomes:banana"
+		"ethereal:coconut", "ethereal:coconut_slice",
+		"farming:melon_8", "farming:pumpkin_8",
+		"ethereal:strawberry", "farming:blackberry",
+		"farming:blueberries", "ethereal:orange",
+		"ethereal:banana",
+		"farming:melon_slice",
 	},
 	view_range = 10,
 	replace_rate = 10,
@@ -57,7 +54,7 @@ mobs:register_mob("animalworld:iguana", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 0,
 	water_damage = 0,
@@ -66,10 +63,8 @@ mobs:register_mob("animalworld:iguana", {
 	fear_height = 3,
 	stay_near = {
 		{
-			"default:jungletree", "mcl_core:jungletree", "mcl_core:jungleleaves",
-			"mcl_trees:leaves_jungle", "mcl_trees:leaves_mangrove", "default:junglegrass",
-			"naturalbiomes:bambooforest_groundgrass", "livingjungle:grass2",
-			"livingjungle::grass1", "livingjungle:alocasia", "livingjungle:flamingoflower"
+			"default:jungletree",
+			"default:junglegrass",
 		}, 5
 	},
 	animation = {
@@ -106,14 +101,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:iguana",
 		nodes = {
-			"livingjungle:jungleground", "livingjungle:leafyjungleground",
-			"mcl_core:dirt_with_grass", "default:dirt_with_coniferous_litter",
+			"default:dirt_with_coniferous_litter",
 			"ethereal:bamboo_dirt"
 		},
 		neighbors = {
-			"default:jungletree", "livingjungle:alocasia", "livingjungle:flamingoflower",
-			"livingjungle:samauma_trunk", "mcl_core:jungletree", "mcl_core:jungleleaves",
-			"mcl_trees:leaves_jungle", "mcl_trees:leaves_mangrove"
+			"default:jungletree",
 		},
 		min_light = 0,
 		interval = 60,

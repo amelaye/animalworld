@@ -26,11 +26,8 @@ mobs:register_mob("animalworld:squid", {
 	jump = false,
 	stay_near = {
 		{
-			"default:sand_with_kelp", "mcl_ocean:bubble_coral", "mcl_ocean:tube_coral",
-			"mcl_ocean:fire_coral", "mcl_ocean:brain_coral", "mcl_ocean:seagrass_gravel",
-			"mcl_ocean:seagrass:sand", "marinara:sand_with_kelp",
-			"default:softcoral_yellow", "marinara:sand_with_seagrass2", "default:clay",
-			"marinara:sand_with_alage"
+			"default:sand_with_kelp",
+			"default:softcoral_yellow", "default:clay",
 		}, 5
 	},
 	drops = {
@@ -60,16 +57,11 @@ mobs:register_mob("animalworld:squid", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"mcl_core:water_source", "mcl_core:water_flowing"
 	},
 	floats = 0,
 	follow = {
-		"mobs:meat_raw", "xocean:fish_edible", "mcl_fishing:pufferfish_raw",
+		"mobs:meat_raw", "xocean:fish_edible",
 		"ethereal:fish_raw", "mobs:clownfish_raw", "mobs:bluefish_raw",
-		"fishing:bait_worm", "fishing:clownfish_raw", "fishing:bluewhite_raw",
-		"fishing:exoticfish_raw", "fishing:fish_raw", "fishing:carp_raw",
-		"fishing:perch_raw", "water_life:meat_raw", "fishing:shark_raw",
-		"fishing:pike_raw"
 	},
 	view_range = 6,
 
@@ -86,14 +78,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:squid",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "mcl_core:water_source",
-			"mcl_core:water_flowing"
+			"default:water_source",
 		},
 		neighbors = {
-			"marinara:sand_with_alage", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "default:clay",
-			"mcl_ocean:seagrass:sand", "mcl_ocean:tube_coral", "mcl_ocean:fire_coral",
-			"mcl_ocean:brain_coral", "mcl_ocean:seagrass_gravel"
+			"default:sand_with_kelp", "default:clay",
 		},
 		min_light = 0,
 		interval = 60,

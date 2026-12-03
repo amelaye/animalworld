@@ -28,13 +28,12 @@ mobs:register_mob("animalworld:treelobster", {
 	pushable = true,
 	stay_near = {
 		{
-			"people:jungleleaves", "mcl_core:jungletree", "mcl_core:jungleleaves",
-			"mcl_trees:leaves_jungle", "people:jungletree", "livingjungle::grass2",
-			"livingjungle::grass1", "livingjungle:alocasia", "livingjungle:flamingoflower"
+			"default:jungleleaves",
+			"default:jungletree",
 		}, 4
 	},
 	follow = {
-		"default:junglegrass", "mcl_core:jungleleaves", "mcl_trees:leaves_jungle",
+		"default:junglegrass",
 		"default:jungleleaves", "default:blueberry_bush_leaves",
 		"default:blueberry_bush_leaves_with_berries"
 	},
@@ -75,10 +74,9 @@ mobs:register_mob("animalworld:treelobster", {
 if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:treelobster",
-		nodes = {"default:dirt_with_rainforest_litter", "mcl_core:dirt_with_grass"},
+		nodes = {"default:dirt_with_rainforest_litter"},
 		neighbors = {
-			"mcl_flowers:tallgrass", "mcl_trees:tree_jungle", "default:junglegrass",
-			"mcl_core:jungletree", "mcl_core:jungleleaves", "mcl_trees:leaves_jungle"
+			"default:junglegrass",
 		},
 		min_light = 0,
 		interval = 30,

@@ -25,13 +25,10 @@ mobs:register_mob("animalworld:nandu", {
 	run_velocity = 3,
 	stay_near = {
 		{
-			"people:feeder", "mcl_flowers:tallgrass", "mcl_flowers:tulip_red",
-			"mcl_flowers:sunflower", "mcl_flowers:poppy", "flowers:tulip_black",
+			"flowers:tulip_black",
 			"flowers:chrysanthemum_green", "flowers:geranium", "flowers:dandelion_white",
-			"default:grass_1", "marinara:reed_bundle", "naturalbiomes:reed_bundle",
-			"farming:straw", "naturalbiomes:bushland_grass",
-			"naturalbiomes:bushland_grass2", "naturalbiomes:bushland_grass3",
-			"naturalbiomes:bushland_grass4"
+			"default:grass_1",
+			"farming:straw",
 		}, 5
 	},
 	runaway = true,
@@ -40,14 +37,9 @@ mobs:register_mob("animalworld:nandu", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "animalworld:wolf",
-		"animalworld:panda", "animalworld:stingray", "marinaramobs:jellyfish",
-		"marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
+		"animalworld:panda", "animalworld:stingray",
 	},
 	drops = {
 		{name = "animalworld:chicken_raw", chance = 1, min = 1, max = 1},
@@ -78,16 +70,12 @@ mobs:register_mob("animalworld:nandu", {
 		die_rotate = true,
 	},
 	follow = {
-		"farming:seed_wheat", "mcl_farming:wheat_seeds", "farming:seed_cotton",
+		"farming:seed_wheat", "farming:seed_cotton",
 		"farming:seed_barley", "farming:seed_oat", "farming:seed_rye", "farming:corn_cob",
 		"farming:seed_hemp", "farming:seed_barley", "farming:seed_oat",
 		"farming:seed_cotton", "farming:seed_sunflower", "farming:seed_wheat",
-		"farming:seed_rye", "naturalbiomes:hazelnut", "naturalbiomes:hazelnut_cracked",
-		"farming:sunflower_seeds_toasted", "livingfloatlands:roasted_pine_nuts",
-		"livingfloatlands:giantforest_oaknut_cracked",
-		"livingfloatlands:coldsteppe_pine3_pinecone",
-		"livingfloatlands:coldsteppe_pine_pinecone",
-		"livingfloatlands:coldsteppe_pine2_pinecone"
+		"farming:seed_rye",
+		"farming:sunflower_seeds_toasted",
 	},
 	view_range = 10,
 
@@ -121,13 +109,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:nandu",
 		nodes = {
-			"mcl_core:dirt_with_grass", "default:dirt_with_grass",
+			"default:dirt_with_grass",
 			"ethereal:prairie_dirt", "ethereal:bamboo_dirt",
-			"naturalbiomes:bushland_bushlandlitter"
 		}, 
 		neighbors = {
-			"group:grass", "group:normal_grass", "mcl_flowers:tallgrass",
-			"mcl_flowers:tulip_red", "mcl_flowers:sunflower", "mcl_flowers:poppy"
+			"group:grass", "group:normal_grass",
 		}, 
 		min_light = 14,
 		interval = 60,

@@ -27,24 +27,17 @@ mobs:register_mob("animalworld:nymph", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 3,
 	pushable = true,
 	view_range = 6,
 	stay_near = {
 		{
-			"marinara:sand_with_alage", "mcl_flowers:waterlily",
-			"mcl_ocean:seagrass:sand", "mcl_core:reeds", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay"
 		}, 4
 	},
 	drops = {
@@ -52,7 +45,7 @@ mobs:register_mob("animalworld:nymph", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 0,
 	fly = true,
@@ -88,10 +81,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:nymph",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "default:river_water_source",
-			"mcl_core:water_source", "mcl_core:water_flowing"
+			"default:water_source", "default:river_water_source",
 		},
-		neighbors = {"flowers:waterlily_waving", "mcl_flowers:waterlily"},
+		neighbors = {"flowers:waterlily_waving"},
 		min_light = 0,
 		interval = 30,
 		active_object_count = 2,

@@ -30,15 +30,6 @@ mobs:register_mob("animalworld:monitor", {
 	runaway = false,
 	jump_height = 4, -- hops up 1-node steps (stepheight is only 0.6)
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
-	stay_near = {
-		{
-			"naturalbiomes:outback_grass", "mcl_core:deadbush", "mcl_core:cactus",
-			"naturalbiomes:outback_grass3", "naturalbiomes:outback_grass2",
-			"naturalbiomes:outback_grass4", "naturalbiomes:outback_grass5",
-			"livingdesert:cactus", "livingdesert:cactus3", "livingdesert:cactus2",
-			"livingdesert:cactus4"
-		}, 5
-	},
 	drops = {
 		{name = "mobs:meat_raw", chance = 1, min = 1, max = 1},
 		{name = "animalworld:monitorcorpse", chance = 7, min = 1, max = 1},
@@ -65,7 +56,7 @@ mobs:register_mob("animalworld:monitor", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 0,
 	view_range = 8,
@@ -76,15 +67,13 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:monitor",
 		nodes = {
-			"default:desert_sand", "mcl_core:sand", "mcl_core:redsand",
-			"default:desert_sandstone", "naturalbiomes:outback_litter",
+			"default:desert_sand",
+			"default:desert_sandstone",
 			"ethereal:dry_dirt", "ethereal:fiery_dirt"
 		},
 		neighbors = {
-			"naturalbiomes:outback_rock", "naturalbiomes:outback_trunk",
-			"default:dry_shrub", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:cactus", "livingdesert:cactus3", "livingdesert:cactus2",
-			"livingdesert:cactus4", "default:cactus"
+			"default:dry_shrub",
+			"default:cactus"
 		},
 		min_light = 0,
 		interval = 60,

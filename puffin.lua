@@ -26,14 +26,9 @@ mobs:register_mob("animalworld:puffin", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	fall_speed = 0,
 	jump_height = 6,
@@ -62,14 +57,12 @@ mobs:register_mob("animalworld:puffin", {
 	},
 	fly_in = {
 		"air", "default:water_source", "default:river_water_source",
-		"mcl_core:water_source", "mcl_core:water_flowing"
 	},
 	floats = 0,
 	follow = {
-		"animalworld:rawfish", "mcl_fishing:pufferfish_raw", "mobs:clownfish_raw",
-		"mobs:bluefish_raw", "fishing:bait_worm", "fishing:clownfish_raw",
-		"fishing:bluewhite_raw", "fishing:exoticfish_raw", "fishing:fish_raw",
-		"fishing:carp_raw", "fishing:perch_raw", "xocean:fish_edible"
+		"animalworld:rawfish", "mobs:clownfish_raw",
+		"mobs:bluefish_raw",
+		"xocean:fish_edible"
 	},
 	view_range = 4,
 
@@ -86,11 +79,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:puffin",
 		nodes = {
-			"default:snowblock", "default:ice", "mcl_core:ice", "mcl_core:snow",
+			"default:snowblock", "default:ice",
 			"ethereal:crystal_dirt"
 		},
 		neighbors = {
-			"default:water_source", "mcl_core:water_source", "mcl_core:water_flowing"
+			"default:water_source",
 		},
 		min_light = 0,
 		interval = 60,

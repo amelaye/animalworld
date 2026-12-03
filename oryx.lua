@@ -32,31 +32,22 @@ mobs:register_mob("animalworld:oryx", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 3,
 	stay_near = {
 		{
-			"livingdesert:date_palm_leaves", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus", "livingdesert:cactus3",
-			"livingdesert:cactus2", "livingdesert:cactus4"
+			"default:dry_shrub",
 		}, 5
 	},
 	follow = {
-		"default:dry_dirt_with_dry_grass", "mcl_flowers:tallgrass", "mcl_core:deadbush",
-		"mcl_bamboo:bamboo", "farming:seed_wheat", "default:junglegrass",
+		"default:dry_dirt_with_dry_grass",
+		"farming:seed_wheat", "default:junglegrass",
 		"farming:seed_oat", "default:apple", "default:dry_dirt_with_dry_grass",
 		"farming:seed_wheat", "default:junglegrass", "farming:seed_oat",
-		"naturalbiomes:savannagrass", "naturalbiomes:savannagrassmall",
-		"naturalbiomes:savanna_flowergrass", "default:grass_3", "default:dry_grass_3",
+		"default:grass_3", "default:dry_grass_3",
 		"ethereal:dry_shrub", "default:dry_shrub", "default:dry_grass_1",
 		"default:dry_grass_2", "default:dry_grass_3", "default:grass_1",
 		"default:grass_2", "default:grass_3", "default:grass_4", "default:grass_5",
@@ -64,19 +55,7 @@ mobs:register_mob("animalworld:oryx", {
 		"default:coldsteppe_grass_1", "default:coldsteppe_grass_2",
 		"default:coldsteppe_grass_3", "default:coldsteppe_grass_4",
 		"default:coldsteppe_grass_5", "default:coldsteppe_grass_6",
-		"naturalbiomes:savanna_grass1", "naturalbiomes:savanna_grass2",
-		"naturalbiomes:savanna_grass3", "naturalbiomes:outback_grass1",
-		"naturalbiomes:outback_grass2", "naturalbiomes:outback_grass3",
-		"naturalbiomes:outback_grass4", "naturalbiomes:outback_grass5",
-		"naturalbiomes:outback_grass6", "naturalbiomes:med_grass1",
-		"naturalbiomes:med_grass2", "naturalbiomes:heath_grass1",
-		"naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3",
-		"naturalbiomes:alpine_grass1", "naturalbiomes:alpine_grass2",
-		"naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3",
-		"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-		"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4",
-		"naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6",
-		"naturalbiomes:bushland_grass7", "group:grass", "group:normal_grass"
+		"group:grass", "group:normal_grass"
 	},
 	view_range = 10,
 	drops = {
@@ -118,12 +97,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:oryx",
 		nodes = {
-			"default:sand", "mcl_core:sand", "mcl_core:redsand",
+			"default:sand",
 			"default:dry_dirt_with_dry_grass", "ethereal:prairie_dirt"
 		}, 
 		neighbors = {
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:euphoriba_trunk",
-			"mcl_core:deadbush", "mcl_core:cactus"
+			"default:dry_shrub",
 		},
 		min_light = 0,
 		interval = 30,

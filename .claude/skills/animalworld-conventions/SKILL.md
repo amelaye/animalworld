@@ -18,8 +18,8 @@ Le dossier racine s'installe tel quel dans `mods/animalworld`. À la racine : un
 
 ## Arborescence
 ```
-mod.conf              depends = mobs · optional_depends = default, mcl_core, mcl_sounds, bucket, ethereal, xocean,
-                      farming, fishing, hunger_ng, livingcaves
+mod.conf              depends = mobs · optional_depends = default, mcl_sounds, bucket, ethereal, xocean,
+                      farming, hunger_ng
 init.lua              globale `animalworld` (sounds, multiply_texture), détection de spawn.lua, dofile de chaque mob,
                       puis tundravegetation, trophies, hunger (si hunger_ng), concretecrafting (si default), spawn.lua
 <animal>.lua ×88      un fichier par animal (spider.lua + spidermale.lua, parrot.lua + parrotflying.lua…)
@@ -46,13 +46,13 @@ if not mobs.custom_spawn_animalworld then
 end
 mobs:register_egg("animalworld:seal", S("Seal"), "aseal.png")
 ```
-- Les listes `nodes`, `neighbors`, `follow`, `runaway_from` citent volontairement des objets de mods absents (naturalbiomes, livingdesert, livingfloatlands, marinaramobs, mcl_*…) : Mobs Redo ignore les noms inconnus. Mais un mob dont **aucun** nœud de spawn ou voisin n'existe dans Minetest Game n'y apparaît **jamais** (aujourd'hui seulement le panda, faute de bambou ; avec ethereal, les 90 peuvent apparaître : voir `luanti-test-debug`). Pour qu'un mob apparaisse dans MTG, ajouter au moins un nœud `default:*` à `nodes` **et** à `neighbors`. Un nom faux d'un mod chargé (faute de frappe, `default:river_water` au lieu de `default:river_water_source`) est ignoré tout aussi silencieusement : vérifier les noms dans le moteur (scénario qui compare chaque `"mod:objet"` cité à `core.registered_items`).
+- Les listes `nodes`, `neighbors`, `follow`, `runaway_from` citent volontairement des objets de mods absents (les mods qui ne sont pas installés) : Mobs Redo ignore les noms inconnus. Mais un mob dont **aucun** nœud de spawn ou voisin n'existe dans Minetest Game n'y apparaît **jamais** (aujourd'hui seulement le panda, faute de bambou ; avec ethereal, les 90 peuvent apparaître : voir `luanti-test-debug`). Pour qu'un mob apparaisse dans MTG, ajouter au moins un nœud `default:*` à `nodes` **et** à `neighbors`. Un nom faux d'un mod chargé (faute de frappe, `default:river_water` au lieu de `default:river_water_source`) est ignoré tout aussi silencieusement : vérifier les noms dans le moteur (scénario qui compare chaque `"mod:objet"` cité à `core.registered_items`).
 - Fourmi : la règle de spawn a pour nœud la fourmilière (`animalworld:anthill`, voisin `air`, toutes hauteurs) : des fourmis sortent de toute fourmilière, générée (litière de conifères, podzol) ou posée par un joueur. Creuser une fourmilière donne des œufs de fourmi, pas la fourmilière, et il n'y a pas de recette.
 - **Animaux dangereux** (les 28 qui sont « monster » dans l'amont : ant, bear, beaver, crocodile, divingbeetle, elephant, hippo, hyena, kobra, leopardseal, monitor, mosquito, owl, panda, polarbear, scorpion, shark, snowleopard, spider, spidermale, stellerseagle, stingray, termite, tiger, viper, volverine, wasp, wolf). Le réglage `animalworld.dangerous_animals` choisit leur type :
   - `monster` (défaut), comme l'amont depuis 50f60dc : ni nourriture, ni apprivoisement, ni lasso, ni `follow` ;
   - `animal` : ils s'apprivoisent comme les autres animaux, nourris 4 fois (sans reproduction), puis protection et capture au filet ou au lasso (25 %).
   Dans leur fichier : `type = animalworld.dangerous_type`, `follow = animalworld.diet("meat", …)` et `on_rightclick = animalworld.tame` (init.lua). En mode `monster`, `diet` et `tame` valent nil : le mob est identique à celui de l'amont.
-  Régimes (listes dans init.lua) : `plants` (nourriture de farming, équivalents mcl_farming), `meat` (viandes crues de Mobs Redo, mobs_animal, animalworld, mcl), `fish` (`group:food_fish_raw` pour tous les poissons d'ethereal, poisson, mollusque et baleine d'animalworld, xocean, mcl).
+  Régimes (listes dans init.lua) : `plants` (nourriture de farming), `meat` (viandes crues de Mobs Redo, mobs_animal, animalworld, mcl), `fish` (`group:food_fish_raw` pour tous les poissons d'ethereal, poisson, mollusque et baleine d'animalworld, xocean, mcl).
   Répartition : végétariens elephant, hippo, panda, beaver, termite, ant, wasp ; carnivores wolf, tiger, snowleopard, hyena, volverine, monitor, kobra, viper, scorpion, spider, spidermale, owl, mosquito ; viande + poisson crocodile, polarbear, leopardseal, shark ; poisson stellerseagle, stingray, divingbeetle ; les trois bear.
   Un nouveau mob dangereux suit le même modèle. Vérifier avec `sim.sh tame`, dans les deux modes.
   Ce que change le type « animal » dans Mobs Redo :

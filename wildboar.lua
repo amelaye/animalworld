@@ -36,22 +36,14 @@ mobs:register_mob("animalworld:wildboar", {
 	pushable = true,
 	stay_near = {
 		{
-			"people:feeder", "mcl_flowers:double:fern", "mcl_flowers:fern",
-			"mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
-			"default:fern_1", "default:fern_2", "marinara:reed_bundle",
-			"naturalbiomes:reed_bundle", "farming:straw", "naturalbiomes:med_flower2",
-			"naturalbiomes:med_grass1", "naturalbiomes:med_grass2",
-			"naturalbiomes:med_flower3"
+			"default:fern_1", "default:fern_2",
+			"farming:straw",
 		}, 6
 	},
 	follow = {
-		"default:apple", "mcl_farming:beetroot_item", "mcl_farming:mushroom_red",
-		"mcl_farming:mushroom_brown", "mcl_farming:carrot_item", "mcl_farming:melon_item",
-		"mcl_farming:potato_item", "mcl_farming:pumpkin_item", "mcl_farming:wheat_item",
-		"mcl_farming:sweet_berry", "farming:potato", "ethereal:banana_bread",
+		"default:apple",
+		"farming:potato", "ethereal:banana_bread",
 		"farming:melon_slice", "farming:carrot", "farming:seed_rice", "farming:corn",
-		"naturalbiomes:hazelnut", "livingfloatlands:giantforest_oaknut"
 	},
 	view_range = 10,
 	replace_rate = 10,
@@ -99,16 +91,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:wildboar",
 		nodes = {
-			"mcl_core:podzol", "default:dirt_with_coniferous_litter", "default:dirt_gray",
-			"naturalbiomes:mediterran_litter", "mcl_core:dirt_with_grass",
-			"mcl_core:podzol", "ethereal:mushroom_dirt", "ethereal:bamboo_dirt"
+			"default:dirt_with_coniferous_litter", "default:dirt_gray",
+			"ethereal:mushroom_dirt", "ethereal:bamboo_dirt"
 		},
 		neighbors = {
-			"default:fern_1", "mcl_flowers:double:fern", "mcl_flowers:fern",
-			"mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
-			"default:fern_2", "naturalbiomes:med_flower2", "naturalbiomes:med_grass1",
-			"naturalbiomes:med_grass2", "naturalbiomes:med_flower3"
+			"default:fern_1",
+			"default:fern_2",
 		},
 		min_light = 0,
 		interval = 60,
@@ -124,7 +112,7 @@ if not mobs.custom_spawn_animalworld then
 				{x = pos.x - 4, y = pos.y - 3, z = pos.z - 4},
 				{x = pos.x + 4, y = pos.y + 3, z = pos.z + 4}, {
 					"default:dirt_with_coniferous_litter", "default:dirt_gray",
-					"naturalbiomes:mediterran_litter"})
+					})
 
 			if nods and #nods > 0 then
 

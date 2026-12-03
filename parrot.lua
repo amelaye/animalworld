@@ -34,22 +34,14 @@ mobs:register_mob("animalworld:parrot", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "animalworld:wolf",
-		"animalworld:panda", "animalworld:stingray", "marinaramobs:jellyfish",
-		"marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
+		"animalworld:panda", "animalworld:stingray",
 	},
 	jump_height = 3,
 	fall_speed = -1,
 	fall_damage = 0,
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
-	stay_near = {
-		{"naturalbiomes:bamboo_leaves", "naturalbiomes:bambooforest_groundgrass"}, 5
-	},
 	drops = {
 		{name = "animalworld:chicken_raw", chance = 1, min = 1, max = 1},
 		{name = "animalworld:chicken_feather", chance = 1, min = 1, max = 1},
@@ -80,16 +72,13 @@ mobs:register_mob("animalworld:parrot", {
 	fly_in = {"air"},
 	floats = 0,
 	follow = {
-		"farming:melon_slice", "mcl_farming:beetroot_item", "mcl_farming:carrot_item",
-		"mcl_farming:melon_item", "mcl_farming:potato_item", "mcl_farming:pumpkin_item",
-		"mcl_farming:wheat_item", "mcl_farming:sweet_berry", "farming:pineapple",
+		"farming:melon_slice",
+		"farming:pineapple",
 		"ethereal:banana", "ethereal:orange", "farming:grapes", "default:apple",
 		"farming:potato", "ethereal:banana_bread", "farming:carrot", "farming:seed_rice",
 		"farming:corn", "farming:wheat", "farming:beans", "farming:barley", "farming:oat",
 		"farming:rye", "mobs:cheese", "farming:bread", "ethereal:banana_bread",
 		"ethereal:banana", "farming:cabbage", "farming:lettuce", "farming:melon_slice",
-		"naturalbiomes:coconut", "naturalbiomes:banana", "livingdesert:date_palm_fruits",
-		"livingdesert:figcactus_fruit" 
 	},
 	view_range = 5,
 
@@ -106,12 +95,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:parrot",
 		nodes = {
-			"naturalbiomes:bambooforest_litter", "mcl_core:dirt_with_grass",
 			"default:dirt_with_rainforest_litter"
 		}, 
 		neighbors = {
-			"naturalbiomes:bamboo_trunk", "mcl_trees:tree_jungle", "mcl_core:jungletree",
-			"mcl_core:jungleleaves", "mcl_trees:leaves_jungle", "mcl_trees:leaves_mangrove",
 			"default:jungletree", "default:jungleleaves", "default:junglegrass"
 		},
 		min_light = 0,

@@ -62,7 +62,7 @@ else
  setmetatable getmetatable dofile loadstring load _G _VERSION table string math os io debug bit jit coroutine
  collectgarbage require
  default stairs walls doors screwdriver creative dye bucket xpanes beds fire tnt player_api
- mcl_sounds mcl_core hunger_ng farming ethereal
+ mcl_sounds hunger_ng farming ethereal
  mobs $MODNAME "
 
 	for f in "${FILES[@]}"; do

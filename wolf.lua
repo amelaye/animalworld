@@ -41,12 +41,7 @@ mobs:register_mob("animalworld:wolf", {
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	stay_near = {
 		{
-			"default:fern_1", "default:fern_2", "mcl_flowers:double:fern",
-			"mcl_flowers:fern", "mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
-			"naturalbiomes:alpine_grass1", "naturalbiomes:alpine_grass2",
-			"naturalbiomes:alpine_grass3", "naturalbiomes:alpine_dandelion",
-			"naturalbiomes:alpine_edelweiss"
+			"default:fern_1", "default:fern_2",
 		}, 6
 	},
 	drops = {
@@ -82,16 +77,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:wolf",
 		nodes = {
-			"mcl_core:podzol", "default:dirt_with_coniferous_litter",
-			"naturalbiomes:alpine_litter", "naturalbiomes:heath_litter",
+			"default:dirt_with_coniferous_litter",
 			"ethereal:dry_dirt"
 		},
 		neighbors = {
-			"default:pine_needles", "mcl_flowers:double:fern", "mcl_flowers:fern",
-			"mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
-			"naturalbiomes:pine_leaves", "heath_juniper_leaves",
-			"naturalbiomes:alppine1_leaves", "naturalbiomes:alppine2_leaves"
+			"default:pine_needles",
+			"heath_juniper_leaves",
 		},
 		min_light = 0,
 		interval = 60,
@@ -106,8 +97,8 @@ if not mobs.custom_spawn_animalworld then
 			local nods = minetest.find_nodes_in_area_under_air(
 				{x = pos.x - 4, y = pos.y - 3, z = pos.z - 4},
 				{x = pos.x + 4, y = pos.y + 3, z = pos.z + 4}, {
-					"default:dirt_with_coniferous_litter", "naturalbiomes:alpine_litter",
-					"naturalbiomes:heath_litter"})
+					"default:dirt_with_coniferous_litter",
+					})
 
 			if nods and #nods > 0 then
 

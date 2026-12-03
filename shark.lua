@@ -32,11 +32,8 @@ mobs:register_mob("animalworld:shark", {
 	jump = false,
 	stay_near = {
 		{
-			"marinara:sand_with_alage", "mcl_ocean:tube_coral", "mcl_ocean:fire_coral",
-			"mcl_ocean:brain_coral", "mcl_ocean:seagrass_gravel", "mcl_flowers:waterlily",
-			"mcl_ocean:seagrass:sand", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay"
 		}, 5
 	},
 	drops = {
@@ -67,7 +64,6 @@ mobs:register_mob("animalworld:shark", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"mcl_core:water_source", "mcl_core:water_flowing"
 	},
 	floats = 0,
 	view_range = 15,
@@ -78,15 +74,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:shark",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "mcl_core:water_source",
-			"mcl_core:water_flowing"
+			"default:water_source",
 		},
 		neighbors = {
-			"marinara:sand_with_alage", "mcl_ocean:seagrass:sand",
-			"mcl_ocean:bubble_coral", "mcl_ocean:tube_coral", "mcl_ocean:fire_coral",
-			"mcl_ocean:brain_coral", "mcl_ocean:seagrass_gravel",
-			"marinara:sand_with_seagrass", "default:sand_with_kelp",
-			"marinara:sand_with_kelp", "default:clay"
+			"default:sand_with_kelp",
+			"default:clay"
 		},
 		min_light = 0,
 		interval = 60,

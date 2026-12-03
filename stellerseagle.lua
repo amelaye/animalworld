@@ -63,12 +63,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:stellerseagle",
 		nodes = {
-			"default:permafrost", "mcl_core:ice", "mcl_core:snow",
+			"default:permafrost",
 			"default:permafrost_with_moss", "default:permafrost_with_stones"
 		},
 		neighbors = {
-			"default:pine_tree", "mcl_core:sprucetree", "mcl_trees:tree_spruce",
-			"mcl_trees:leaves_spruce", "animalworld:animalworld_tundrashrub1",
+			"default:pine_tree",
+			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
 			"animalworld:animalworld_tundrashrub3",
 			"animalworld:animalworld_tundrashrub4"

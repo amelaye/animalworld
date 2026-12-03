@@ -55,7 +55,7 @@ mobs:register_mob("animalworld:beaver", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 1,
 	view_range = 5,
@@ -66,8 +66,7 @@ if not mobs.custom_spawn_animalworld then
 mobs:spawn({
 	name = "animalworld:beaver",
 	nodes = {
-		"mcl_core:water_source", "default:water_source", "default:river_water_source",
-		"mcl_core:water_source", "mcl_core:water_flowing"
+		"default:water_source", "default:river_water_source",
 	},
 	neighbors = {"animalworld:beaver_nest"},
 	min_light = 0,
@@ -97,23 +96,3 @@ minetest.register_node("animalworld:beaver_nest", {
 	sounds = animalworld.sounds.node_sound_wood_defaults(),
 })
 
-if core.get_modpath("naturalbiomes") then
-	
-	minetest.register_decoration({
-		name = "animalworld:beavernest",
-		deco_type = "schematic",
-		place_on = {"naturalbiomes:alderswamp_litter"},
-		place_offset_y = -2,
-		sidelen = 16,
-		fill_ratio = 0.00018,
-		biomes = {"naturalbiomes:alderswamp"},
-		y_max = 1,
-		y_min = 0,
-		schematic = minetest.get_modpath("animalworld")
-				.. "/schematics/animalworld_beavernest.mts",
-		flags = {"place_center_x", "force_placement"},
-		rotation = "random",
-		spawn_by = "naturalbiomes:alderswamp_litter",
-		num_spawn_by = 8,
-	})
-end

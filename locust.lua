@@ -32,23 +32,16 @@ mobs:register_mob("animalworld:locust", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 6,
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	stay_near = {
 		{
 			"default:dry_grass_1", "default:dry_grass_2", "default:dry_grass_3",
-			"default:dry_grass_4", "naturalbiomes:bushland_grass",
-			"naturalbiomes:bushland_grass2", "naturalbiomes:bushland_grass3",
-			"naturalbiomes:bushland_grass4"
+			"default:dry_grass_4",
 		}, 4
 	},
 	drops = {
@@ -99,18 +92,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:locust",
 		nodes = {
-			"default:dry_dirt_with_dry_grass", "mcl_core:dirt_with_grass",
-			"ethereal:prairie_dirt", "naturalbiomes:bushland_bushlandlitter"
+			"default:dry_dirt_with_dry_grass",
+			"ethereal:prairie_dirt",
 		}, 
 		neighbors = {
-			"naturalbiomes:heath_grass", "mcl_flowers:tallgrass",
-			"naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3",
-			"naturalbiomes:heatherflower", "naturalbiomes:heatherflower2",
-			"naturalbiomes:heatherflower3", "group:grass", "group:normal_grass",
-			"naturalbiomes:med_flower2", "naturalbiomes:med_grass1",
-			"naturalbiomes:med_grass2", "naturalbiomes:med_flower3",
-			"naturalbiomes:bushland_grass4", "naturalbiomes:bushland_grass5",
-			"naturalbiomes:bushland_grass6", "group:grass", "group:normal_grass"
+			"group:grass", "group:normal_grass",
+			"group:grass", "group:normal_grass"
 		},
 		min_light = 0,
 		interval = 60,

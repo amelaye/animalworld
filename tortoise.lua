@@ -29,24 +29,16 @@ mobs:register_mob("animalworld:tortoise", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 4, -- hops up 1-node steps (stepheight is only 0.6)
 	stay_near = {
 		{
-			"default:marram_grass_1", "mcl_core:dirt_with_grass",
+			"default:marram_grass_1",
 			"default:marram_grass_2", "default:marram_grass_3",
-			"livingdesert:date_palm_leaves", "livingdesert:yucca", "default:dry_shrub",
-			"livingdesert:figcactus_trunk", "livingdesert:coldsteppe_grass1",
-			"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-			"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4"
+			"default:dry_shrub",
 		}, 6
 	},
 	drops = {
@@ -79,9 +71,9 @@ mobs:register_mob("animalworld:tortoise", {
 	view_range = 4,
 	replace_rate = 10,
 	replace_what = {
-		"farming:carrot_7", "mcl_fishing:pufferfish_raw", "farming:carrot_8",
+		"farming:carrot_7", "farming:carrot_8",
 		"farming_plus:carrot", "farming:tomato", "farming:lettuce", "farming:cucumber",
-		"farming:cabbage", "livingdesert:date_palm_fruits", "livingdesert:figcactus_fruit"
+		"farming:cabbage",
 	},
 	replace_with = "air",
 
@@ -98,18 +90,13 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:tortoise",
 		nodes = {
-			"default:sand", "mcl_core:sand", "naturalbiomes:mediterran_litter",
-			"naturalbiomes:bushland_bushlandlitter", "ethereal:prairie_dirt"
+			"default:sand",
+			"ethereal:prairie_dirt"
 		},
 		neighbors = {
-			"naturalbiomes:bushland_grass", "mcl_flowers:tallgrass",
-			"naturalbiomes:bushland_grass2", "naturalbiomes:bushland_grass3",
-			"naturalbiomes:bushland_grass4", "livingdesert:date_palm_leaves",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4",
-			"default:cactus", "naturalbiomes:med_flower2", "naturalbiomes:med_grass1",
-			"naturalbiomes:med_grass2", "naturalbiomes:med_flower3", "group:grass",
+			"default:dry_shrub",
+			"default:cactus",
+			"group:grass",
 			"group:normal_grass"
 		},
 		min_light = 0,

@@ -29,14 +29,9 @@ mobs:register_mob("animalworld:bat", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	fall_speed = 0,
 	jump_height = 6,
@@ -66,9 +61,8 @@ mobs:register_mob("animalworld:bat", {
 	fly_in = {"air"},
 	floats = 0,
 	follow = {
-		"animalworld:rawfish", "mcl_fishing:pufferfish_raw", "ethereal:worm",
-		"ethereal:fish_raw", "fishing:fish_raw", "xocean:fish_edible",
-		"livingdesert:date_palm_fruits", "livingdesert:figcactus_fruit"
+		"animalworld:rawfish", "ethereal:worm",
+		"ethereal:fish_raw", "xocean:fish_edible",
 	},
 	view_range = 4,
 
@@ -82,7 +76,7 @@ mobs:register_mob("animalworld:bat", {
 
 
 local spawn_on = {
-	"mcl_core:dirt_with_grass", "default:dirt_with_grass",
+	"default:dirt_with_grass",
 	"default:dry_dirt_with_dry_grass", "default:dirt_with_rainforest_litter",
 	"default:dirt_with_coniferous_litter"
 }
@@ -93,16 +87,6 @@ if minetest.get_modpath("ethereal") then
 		"default:dirt_with_rainforest_litter", "default:dirt_with_coniferous_litter",
 		"ethereal:gray_dirt", "ethereal:mushroom_dirt", "ethereal:grove_dirt"
 	}
-end
-
-if core.get_modpath("naturalbiomes") then
-	table.insert(spawn_on, "naturalbiomes:mediterran_litter")
-	table.insert(spawn_on, "naturalbiomes:bushland_bushlandlitter")
-end
-
-if core.get_modpath("livingjungle") then
-	table.insert(spawn_on, "livingjungle:jungleground")
-	table.insert(spawn_on, "livingjungle:leafyjungleground")
 end
 
 if not mobs.custom_spawn_animalworld then

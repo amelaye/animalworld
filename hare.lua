@@ -25,14 +25,9 @@ mobs:register_mob("animalworld:hare", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 6,
 	drops = {
@@ -58,27 +53,15 @@ mobs:register_mob("animalworld:hare", {
 		die_rotate = true,
 	},
 	follow = {
-		"farming:carrot", "mcl_farming:beetroot_item", "mcl_farming:carrot_item",
+		"farming:carrot",
 		"farming_plus:carrot_item", "default:grass_1", "farming:carrot",
 		"farming_plus:carrot", "farming:lettuce", "farming:cabbage",
 		"ethereal:snowygrass", "default:dry_grass_1", "default:grass_1",
 		"default:marram_grass_1", "default:coldsteppe_grass_1",
 		"default:coldsteppe_grass_2", "default:coldsteppe_grass_3",
 		"default:coldsteppe_grass_4", "default:coldsteppe_grass_5",
-		"default:coldsteppe_grass_6", "naturalbiomes:savanna_grass1",
-		"naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3",
-		"naturalbiomes:outback_grass1", "naturalbiomes:outback_grass2",
-		"naturalbiomes:outback_grass3", "naturalbiomes:outback_grass4",
-		"naturalbiomes:outback_grass5", "naturalbiomes:outback_grass6",
-		"naturalbiomes:med_grass1", "naturalbiomes:med_grass2",
-		"naturalbiomes:heath_grass1", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:alpine_grass1",
-		"naturalbiomes:alpine_grass2", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:", "naturalbiomes:",
-		"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-		"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4",
-		"naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6",
-		"naturalbiomes:bushland_grass7", "group:grass", "group:normal_grass"
+		"default:coldsteppe_grass_6",
+		"group:grass", "group:normal_grass"
 	},
 	view_range = 8,
 	replace_rate = 10,
@@ -104,19 +87,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:hare",
 		nodes = {
-			"mcl_core:dirt_with_grass", "default:dirt_with_grass",
-			"naturalbiomes:mediterran_litter", "naturalbiomes:heath_litter",
-			"naturalbiomes:bushland_bushlandlitter", "ethereal:prairie_dirt"
+			"default:dirt_with_grass",
+			"ethereal:prairie_dirt"
 		},
 		neighbors = {
-			"naturalbiomes:heath_grass", "mcl_flowers:tallgrass", "mcl_flowers:tulip_red",
-			"mcl_flowers:sunflower", "mcl_flowers:poppy", "naturalbiomes:heath_grass2",
-			"naturalbiomes:heath_grass3", "naturalbiomes:heatherflower",
-			"naturalbiomes:heatherflower2", "naturalbiomes:heatherflower3", "group:grass",
-			"group:normal_grass", "naturalbiomes:med_flower2", "naturalbiomes:med_grass1",
-			"naturalbiomes:med_grass2", "naturalbiomes:med_flower3",
-			"naturalbiomes:bushland_grass4", "naturalbiomes:bushland_grass5",
-			"naturalbiomes:bushland_grass6"
+			"group:grass",
+			"group:normal_grass",
 		},
 		min_light = 0,
 		interval = 60,

@@ -30,8 +30,8 @@ mobs:register_mob("animalworld:bear", {
 	jump_height = 6,
 	stay_near = {
 		{
-			"people:feeder", "default:fern_1", "default:fern_2", "marinara:reed_bundle",
-			"naturalbiomes:reed_bundle", "farming:straw"
+			"default:fern_1", "default:fern_2",
+			"farming:straw"
 		}, 6
 	},
 	drops = {
@@ -61,7 +61,6 @@ mobs:register_mob("animalworld:bear", {
 
 
 local spawn_on = {
-	"mcl_core:podzol", "mcl_core:dirt_with_grass",
 	"default:dirt_with_coniferous_litter", "default:permafrost_with_moss"
 }
 
@@ -70,21 +69,15 @@ if minetest.get_modpath("ethereal") then
 	table.insert(spawn_on, "ethereal:gray_dirt")
 end
 
-if core.get_modpath("livingdesert") then
-	table.insert(spawn_on, "livingdesert:coldsteppe_ground3")
-end
-
 if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:bear",
 		nodes = spawn_on,
 		neighbors = {
-			"livingdesert:pine_leaves", "livingdesert:pine_leaves2",
-			"livingdesert:pine_leaves3", "animalworld:animalworld_tundrashrub1",
+			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
 			"animalworld:animalworld_tundrashrub3",
 			"animalworld:animalworld_tundrashrub4", "default:fern_1", "default:fern_2",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce"
 		},
 		min_light = 0,
 		interval = 60,

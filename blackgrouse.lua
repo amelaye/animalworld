@@ -42,13 +42,8 @@ mobs:register_mob("animalworld:blackgrouse", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:wolf",
-		"animalworld:panda", "animalworld:stingray", "marinaramobs:jellyfish",
-		"marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
+		"animalworld:panda", "animalworld:stingray",
 	},
 	drops = {
 		{name = "animalworld:chicken_raw", chance = 1, min = 1, max = 1},
@@ -60,11 +55,8 @@ mobs:register_mob("animalworld:blackgrouse", {
 	fear_height = 3,
 	stay_near = {
 		{
-			"naturalbiomes:heath_grass", "mcl_flowers:double:fern", "mcl_flowers:fern",
-			"mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3",
-			"naturalbiomes:heatherflower", "naturalbiomes:heatherflower2",
-			"naturalbiomes:heatherflower3"
+			"default:fern_1", "default:fern_2", "default:fern_3", "default:grass_3",
+			"farming:blueberry_4"
 		}, 5
 	},
 	animation = {
@@ -87,15 +79,7 @@ mobs:register_mob("animalworld:blackgrouse", {
 		die_rotate = true,
 	},
 	follow = {
-		"naturalbiomes:bamboo_sapling", "mcl_flowers:tallgrass", "mcl_core:deadbush",
-		"mcl_bamboo:bamboo", "livingfloatlands:coldsteppe_pine3_sapling",
-		"livingfloatlands:coldsteppe_pine2_sapling",
-		"livingfloatlands:coldsteppe_pine_sapling", "naturalbiomes:alppine1_sapling",
-		"naturalbiomes:alpine_cowberrybush_sapling", "naturalbiomes:alppine2_sapling",
-		"livingfloatlands:giantforest_paleoredwood_sapling",
-		"naturalbiomes:juniper_sapling", "default:pine_sapling",
-		"livingdesert:pine_sapling3", "livingdesert:pine_sapling2",
-		"livingdesert:pine_sapling"
+		"default:pine_sapling",
 	},
 	view_range = 10,
 
@@ -137,14 +121,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:blackgrouse",
 		nodes = {
-			"naturalbiomes:heath_litter", "mcl_core:dirt_with_grass", "mcl_core:podzol",
 			"default:dirt_with_coniferous_litter"
 		}, 
 		neighbors = {
-			"mcl_flowers:double:fern", "mcl_flowers:fern", "naturalbiomes:heath_grass",
-			"naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3",
-			"naturalbiomes:heatherflower", "naturalbiomes:heatherflower2",
-			"naturalbiomes:heatherflower3",
 			"default:fern_1", "default:fern_2", "default:fern_3"
 		},
 		min_light = 0,

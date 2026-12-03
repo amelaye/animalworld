@@ -39,14 +39,6 @@ mobs:register_mob("animalworld:hyena", {
 	lava_damage = 4,
 	light_damage = 0,
 	fear_height = 4,
-	stay_near = {
-		{
-			"naturalbiomes:savanna_flowergrass", "mcl_trees:leaves_acacia",
-			"mcl_core:acacialeaves", "naturalbiomes:savanna_grass",
-			"naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3",
-			"naturalbiomes:savannagrass"
-		}, 6
-	},
 	animation = {
 		speed_normal = 75,
 		stand_start = 0,
@@ -69,13 +61,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:hyena",
 		nodes = {
-			"default:dry_dirt_with_dry_grass", "naturalbiomes:savannalitter",
-			"mcl_core:dirt_with_grass", "ethereal:dry_dirt"
+			"default:dry_dirt_with_dry_grass",
+			"ethereal:dry_dirt"
 		},
 		neighbors = {
-			"group:grass", "group:normal_grass", "naturalbiomes:savanna_grass2",
-			"naturalbiomes:savanna_grass3", "mcl_trees:leaves_acacia",
-			"mcl_core:acacialeaves", "mcl_core:acaciatree", "mcl_trees:tree_acacia"
+			"group:grass", "group:normal_grass",
 		},
 		min_light = 0,
 		interval = 60,
@@ -89,7 +79,7 @@ if not mobs.custom_spawn_animalworld then
 			local nods = minetest.find_nodes_in_area_under_air(
 				{x = pos.x - 4, y = pos.y - 3, z = pos.z - 4},
 				{x = pos.x + 4, y = pos.y + 3, z = pos.z + 4},
-				{"default:dry_dirt_with_dry_grass", "naturalbiomes:savannalitter"})
+				{"default:dry_dirt_with_dry_grass"})
 
 			if nods and #nods > 0 then
 

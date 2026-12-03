@@ -29,22 +29,14 @@ mobs:register_mob("animalworld:goldenmole", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:divingbeetle", "animalworld:scorpion",
 		"animalworld:polarbear", "animalworld:leopardseal", "animalworld:stellerseagle",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 6,
 	stay_near = {
 		{
-			"livingdesert:date_palm_leaves", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4"
+			"default:dry_shrub",
 		}, 5
 	},
 	pushable = true,
@@ -69,7 +61,7 @@ mobs:register_mob("animalworld:goldenmole", {
 		die_rotate = true,
 	},
 	follow = {
-		"fishing:bait:worm", "bees:frame_full", "ethereal:worm", "animalworld:ant",
+		"ethereal:worm", "animalworld:ant",
 		"animalworld:termite", "animalworld:cockroach"
 	},
 	view_range = 10,
@@ -80,12 +72,9 @@ mobs:register_mob("animalworld:goldenmole", {
 if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:goldenmole",
-		nodes = {"default:desert_sand", "mcl_core:sand", "mcl_core:redsand"},
+		nodes = {"default:desert_sand"},
 		neighbors = {
-			"livingdesert:date_palm_leaves", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4",
+			"default:dry_shrub",
 			"default:cactus"
 		},
 		min_light = 14,

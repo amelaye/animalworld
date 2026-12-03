@@ -33,14 +33,9 @@ mobs:register_mob("animalworld:robin", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 4,
 	drops = {
@@ -51,16 +46,6 @@ mobs:register_mob("animalworld:robin", {
 	lava_damage = 4,
 	light_damage = 0,
 	fear_height = 6,
-	stay_near = {
-		{
-			"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-			"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4",
-			"naturalbiomes:bushland_wildrose_leaves",
-			"naturalbiomes:bushland_wildrose_leaves2",
-			"naturalbiomes:bushland_hazelnut_leaves",
-			"naturalbiomes:bushland_hazelnut_leaves2"
-		}, 5
-	},
 	animation = {
 		speed_normal = 100,
 		stand_start = 0,
@@ -85,9 +70,8 @@ mobs:register_mob("animalworld:robin", {
 	fly_in = {"air"},
 	floats = 0,
 	follow = {
-		"fishing:bait:worm", "farming:seed_wheat", "mcl_farming:wheat_seeds",
+		"farming:seed_wheat",
 		"farming:seed_rice", "farming:seed_oat", "ethereal:pine_nuts", "ethereal:worm",
-		"naturalbiomes:blackberry", "naturalbiomes:wildrose"
 	},
 	view_range = 4,
 
@@ -104,21 +88,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:robin",
 		nodes = {
-			"naturalbiomes:bushland_bushlandlitter", "mcl_core:dirt_with_grass",
 			"default:dirt_with_grass"
 		}, 
 		neighbors = {
-			"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-			"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4",
-			"naturalbiomes:bushland_wildrose_leaves",
-			"naturalbiomes:bushland_wildrose_leaves2",
-			"naturalbiomes:bushland_hazelnut_leaves",
-			"naturalbiomes:bushland_hazelnut_leaves2", "mcl_flowers:tallgrass",
-			"mcl_flowers:tulip_red", "mcl_flowers:sunflower", "mcl_flowers:poppy",
-			"mcl_core:birchtree", "mcl_trees:tree_birch", "mcl_trees:tree_oak",
-			"mcl_trees:tree_dark_oak", "mcl_core:tree", "mcl_trees:leaves_oak",
-			"mcl_trees:leaves_dark_oak", "mcl_core:leaves", "mcl_core:birchleaves",
-			"mcl_core:darkleaves", "mcl_core:spruceleaves",
 			"default:tree", "default:leaves", "default:bush_stem", "default:bush_leaves",
 			"default:aspen_tree", "default:aspen_leaves", "ethereal:birch_trunk",
 			"ethereal:birch_leaves"

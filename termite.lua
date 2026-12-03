@@ -60,8 +60,7 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:termite",
 		nodes = {
-			"default:dry_dirt_with_dry_grass", "mcl_core:dirt_with_grass",
-			"mcl_core:dirt_with_grass"
+			"default:dry_dirt_with_dry_grass",
 		},
 		neighbors = {"animalworld:termitemould"},
 		min_light = 0,
@@ -86,9 +85,9 @@ minetest.register_craftitem(":animalworld:termitequeen", {
 
 minetest.register_decoration({
 	deco_type = "simple",
-	place_on = {"default:dry_dirt_with_dry_grass", "mcl_core:dirt_with_grass"},
+	place_on = {"default:dry_dirt_with_dry_grass"},
 	neighbors = {
-		"default:acacia_bush_leaves", "mcl_trees:leaves_acacia",  "mcl_core:acacialeaves"
+		"default:acacia_bush_leaves",
 	},
 	sidelen = 16,
 	noise_params = {

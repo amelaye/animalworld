@@ -24,7 +24,6 @@ mobs:register_mob("animalworld:mosquito", {
 		death = "animalworld_mosquito",
 	},
 	makes_footstep_sound = false,
-	stay_near = {"naturalbiomes:alderswamp_reed", 5},
 	view_range = 15,
 	walk_velocity = 2,
 	walk_chance = 50,
@@ -62,10 +61,6 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:mosquito",
 		nodes = {
-			"naturalbiomes:alderswamp_reed", "mcl_core:dirt_with_grass",
-			"naturalbiomes:alderswamp_reed2", "naturalbiomes:alderswamp_reed3",
-			"naturalbiomes:swampgrass", "livingjungle:jungleground",
-			"livingjungle:leafyjungleground",
 			"default:dirt_with_rainforest_litter", "ethereal:mud", "default:papyrus"
 		},
 		neighbors = {"air"},

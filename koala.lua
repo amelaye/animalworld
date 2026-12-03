@@ -33,17 +33,10 @@ mobs:register_mob("animalworld:koala", {
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	pushable = true,
 	follow = {
-		"naturalbiomes:outback_leaves", "mcl_core:leaves", "default:leaves",
+		"default:leaves",
 		"default:acacia_leaves"
 	},
 	view_range = 6,
-	stay_near = {
-		{
-			"naturalbiomes:outback_leaves", "naturalbiomes:outback_trunk",
-			"naturalbiomes:outback_bush_leaves", "mcl_trees:leaves_acacia",
-			"mcl_core:acacialeaves"
-		}, 5
-	},
 	drops = {
 		{name = "mobs:meat_raw", chance = 1, min = 1, max = 1},
 	},
@@ -83,14 +76,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:koala",
 		nodes = {
-			"naturalbiomes:outback_litter", "mcl_core:dirt_with_grass",
 			"default:dirt_with_coniferous_litter", "ethereal:bamboo_dirt",
 			"default:dry_dirt_with_dry_grass"
 		},
 		neighbors = {
-			"naturalbiomes:outback_trunk", "naturalbiomes:outback_bush_leaves",
-			"naturalbiomes:outback_leaves", "mcl_trees:leaves_acacia",
-			"mcl_core:acacialeaves",
 			"default:acacia_tree", "default:acacia_leaves"
 		},
 		min_light = 0,

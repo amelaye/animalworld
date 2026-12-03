@@ -31,9 +31,7 @@ mobs:register_mob("animalworld:volverine", {
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	stay_near = {
 		{
-			"default:pine_needles", "mcl_flowers:double:fern", "mcl_flowers:fern",
-			"mcl_flowers:tallgrass", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
+			"default:pine_needles",
 			"animalworld:animalworld_tundrashrub5",
 			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
@@ -75,10 +73,10 @@ if not mobs.custom_spawn_animalworld then
 		name = "animalworld:volverine",
 		nodes = {
 			"default:dirt_with_snow", "default:permafrost_with_moss", "default:snowblock",
-			"default:snow", "mcl_core:snow", "default:dirt_with_snow"
+			"default:snow", "default:dirt_with_snow"
 		},
 		neighbors = {
-			"default:pine_needles", "mcl_core:sprucetree",
+			"default:pine_needles",
 			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
 			"animalworld:animalworld_tundrashrub3",

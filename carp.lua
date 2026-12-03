@@ -24,7 +24,7 @@ mobs:register_mob("animalworld:carp", {
 	fly = true,
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	fall_speed = 0,
 	runaway = true,
@@ -33,24 +33,15 @@ mobs:register_mob("animalworld:carp", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:divingbeetle", "animalworld:scorpion",
 		"animalworld:polarbear", "animalworld:leopardseal", "animalworld:stellerseagle",
 		"player", "animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 0,
 	stay_near = {
 		{
-			"marinara:sand_with_alage", "mcl_flowers:waterlily",
-			"mcl_ocean:seagrass:sand", "mcl_core:reeds", "mcl_ocean:bubble_coral",
-			"mcl_ocean:tube_coral", "mcl_ocean:fire_coral", "mcl_ocean:brain_coral",
-			"mcl_ocean:seagrass_gravel", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay"
 		}, 5
 	},
 	stepheight = 0,
@@ -79,8 +70,8 @@ mobs:register_mob("animalworld:carp", {
 	},
 	floats = 0,
 	follow = {
-		"ethereal:worm", "marinara:sand_with_seagrass", "marinara:sand_with_seagrass2",
-		"seaweed", "fishing:bait_worm", "default:grass", "farming:cucumber",
+		"ethereal:worm",
+		"seaweed", "default:grass", "farming:cucumber",
 		"farming:cabbage", "animalworld:ant", "animalworld:termite",
 		"animalworld:fishfood", "animalworld:cockroach", "animalworld:anteggs_raw",
 		"group:grass", "group:normal_grass"
@@ -100,13 +91,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:carp",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "default:river_water_source"
+			"default:water_source", "default:river_water_source"
 		},
 		neighbors = {
-			"marinara:sand_with_alage", "mcl_flowers:waterlily",
-			"mcl_ocean:seagrass:sand", "mcl_core:reeds", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay"
 		},
 		min_light = 14,
 		interval = 60,

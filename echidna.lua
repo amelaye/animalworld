@@ -29,15 +29,11 @@ mobs:register_mob("animalworld:echidna", {
 	pushable = true,
 	stay_near = {
 		{
-			"animalworld:termitemould", "naturalbiomes:outback_grass",
-			"naturalbiomes:outback_grass3", "naturalbiomes:outback_grass2",
-			"naturalbiomes:outback_grass4", "naturalbiomes:outback_grass5",
-			"livingdesert:cactus", "livingdesert:cactus3", "livingdesert:cactus2",
-			"livingdesert:cactus4"
+			"animalworld:termitemould",
 		}, 6
 	},
 	follow = {
-		"fishing:bait:worm", "bees:frame_full", "ethereal:worm", "animalworld:ant",
+		"ethereal:worm", "animalworld:ant",
 		"animalworld:termite"
 	},
 	view_range = 3,
@@ -79,14 +75,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:echidna",
 		nodes = {
-			"naturalbiomes:outback_litter", "mcl_core:sand",
-			"default:dirt_with_rainforest_litter", "mcl_core:podzol"
+			"default:dirt_with_rainforest_litter",
 		},
 		neighbors = {
-			"group:grass", "mcl_core:deadbush", "mcl_core:cactus", "group:normal_grass",
-			"naturalbiomes:outback_grass", "naturalbiomes:outback_grass3",
-			"naturalbiomes:outback_grass2", "naturalbiomes:outback_grass4",
-			"naturalbiomes:outback_grass5"
+			"group:grass", "group:normal_grass",
 		},
 		min_light = 0,
 		interval = 30,

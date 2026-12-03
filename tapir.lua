@@ -33,31 +33,22 @@ mobs:register_mob("animalworld:tapir", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 3,
 	pushable = true,
 	follow = {
 		"default:apple", "default:dry_dirt_with_dry_grass", "farming:seed_wheat",
-		"default:junglegrass", "farming:seed_oat", "naturalbiomes:savannagrass",
-		"naturalbiomes:savannagrassmall", "naturalbiomes:savanna_flowergrass",
+		"default:junglegrass", "farming:seed_oat",
 		"default:grass_3", "default:dry_grass_3", "ethereal:dry_shrub"
 	},
 	view_range = 10,
 	stay_near = {
 		{
-			"default:jungletree", "mcl_core:jungletree", "mcl_core:jungleleaves",
-			"mcl_trees:leaves_jungle", "mcl_trees:leaves_mangrove", "default:junglegrass",
-			"naturalbiomes:bamboo_leaves", "naturalbiomes:bambooforest_groundgrass",
-			"livingjungle::grass2", "livingjungle::grass1", "livingjungle:alocasia",
-			"livingjungle:flamingoflower"
+			"default:jungletree",
+			"default:junglegrass",
 		}, 5
 	},
 	drops = {
@@ -100,15 +91,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:tapir",
 		nodes = {
-			"livingjungle:jungleground", "livingjungle:leafyjungleground",
-			"mcl_core:dirt_with_grass", "default:dry_dirt_with_dry_grass",
+			"default:dry_dirt_with_dry_grass",
 			"ethereal:prairie_dirt"
 		},
 		neighbors = {
-			"default:jungletree", "mcl_trees:tree_jungle", "livingjungle:alocasia",
-			"livingjungle:flamingoflower", "livingjungle:samauma_trunk",
-			"mcl_core:jungletree", "mcl_core:jungleleaves", "mcl_trees:leaves_jungle",
-			"mcl_trees:leaves_mangrove"
+			"default:jungletree",
 		},
 		min_light = 0,
 		interval = 60,

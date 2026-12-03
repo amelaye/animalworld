@@ -72,12 +72,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:elephant",
 		nodes = {
-			"default:dry_dirt_with_dry_grass", "mcl_core:dirt_with_grass",
+			"default:dry_dirt_with_dry_grass",
 			"ethereal:grove_dirt"
 		},
 		neighbors = {
-			"group:grass", "group:normal_grass", "mcl_trees:leaves_acacia",
-			"mcl_core:acacialeaves"
+			"group:grass", "group:normal_grass",
 		},
 		min_light = 0,
 		interval = 60,

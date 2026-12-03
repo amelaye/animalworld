@@ -29,9 +29,6 @@ mobs:register_mob("animalworld:vulture", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player"
 	},
@@ -64,11 +61,9 @@ mobs:register_mob("animalworld:vulture", {
 	fly_in = {"air"},
 	floats = 0,
 	follow = {
-		"ethereal:fish_raw", "animalworld:rawfish",  "mcl_mobitems:chicken",
-		"mcl_fishing:pufferfish_raw", "mcl_mobitems:rotten_flesh", "mcl_mobitems:mutton",
-		"mcl_mobitems:beef", "mcl_mobitems:porkchop", "mcl_mobitems:rabbit",
-		"mobs_fish:tropical", "mobs:meat_raw", "animalworld:rabbit_raw",
-		"animalworld:pork_raw", "water_life:meat_raw"
+		"ethereal:fish_raw", "animalworld:rawfish",
+		"mobs:meat_raw", "animalworld:rabbit_raw",
+		"animalworld:pork_raw",
 	},
 	view_range = 10,
 
@@ -85,21 +80,13 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:vulture",
 		nodes = {
-			"mcl_core:dirt_with_grass", "mcl_core:dirt_with_grass",
 			"default:dirt_with_grass", "default:dry_dirt_with_dry_grass",
-			"default:desert_sand", "default:stone", "livingdesert:coldsteppe_ground4",
-			"livingdesert:coldsteppe_ground3", "default:stone",
-			"livingdesert:coldsteppe_ground4", "livingdesert:coldsteppe_ground3"
+			"default:desert_sand", "default:stone",
+			"default:stone",
 		},
 		neighbors = {
-			"group:grass", "mcl_flowers:tallgrass", "mcl_flowers:tulip_red",
-			"mcl_flowers:sunflower", "mcl_flowers:poppy", "mcl_core:birchtree",
-			"mcl_trees:tree_birch", "mcl_trees:tree_oak", "mcl_trees:tree_dark_oak",
-			"mcl_core:tree", "mcl_trees:leaves_oak", "mcl_trees:leaves_dark_oak",
-			"mcl_core:leaves", "mcl_core:birchleaves", "mcl_core:darkleaves",
-			"mcl_core:spruceleaves", "group:normal_grass",
-			"livingdesert:coldsteppe_grass1", "livingdesert:coldsteppe_grass2",
-			"livingdesert:coldsteppe_grass3", "livingdesert:coldsteppe_grass4",
+			"group:grass",
+			"group:normal_grass",
 			"default:dry_shrub"
 		},
 		min_light = 0,

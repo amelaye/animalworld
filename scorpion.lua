@@ -25,10 +25,7 @@ mobs:register_mob("animalworld:scorpion", {
 	runaway = false,
 	stay_near = {
 		{
-			"livingdesert:date_palm_leaves", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4"
+			"default:dry_shrub",
 		}, 4
 	},
 	jump_height = 4, -- hops up 1-node steps (stepheight is only 0.6)
@@ -64,18 +61,12 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:scorpion",
 		nodes = {
-			"default:desert_sand", "mcl_core:sand", "mcl_core:redsand",
+			"default:desert_sand",
 			"default:desert_sandstone", "default:sandstone", "ethereal:dry_dirt",
-			"ethereal:fiery_dirt", "naturalbiomes:bambooforest_litter",
-			"livingdesert:coldsteppe_ground"
+			"ethereal:fiery_dirt",
 		},
 		neighbors = {
-			"livingdesert:date_palm_leaves", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:cactus", "livingdesert:cactus3", "livingdesert:cactus2",
-			"livingdesert:cactus4", "livingdesert:saxaul_trunk",
-			"naturalbiomes:bambooforest_groundgrass",
-			"naturalbiomes:bambooforest_groundgrass2"
+			"default:dry_shrub",
 		},
 		min_light = 0,
 		interval = 60,

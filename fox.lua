@@ -39,14 +39,9 @@ mobs:register_mob("animalworld:fox", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	pushable = true,
 	stay_near = {
@@ -61,15 +56,13 @@ mobs:register_mob("animalworld:fox", {
 	follow = {
 		"default:apple", "farming:potato", "ethereal:banana_bread", "farming:melon_slice",
 		"farming:carrot", "farming:seed_rice", "farming:corn", "ethereal:fish_raw",
-		"animalworld:rawfish", "mobs_fish:tropical", "mobs:meat_raw",
-		"animalworld:rabbit_raw", "xocean:fish_edible", "fishing:fish_raw",
-		"water_life:meat_raw", "fishing:carp_raw", "animalworld:chicken_raw",
-		"naturalbiomes:blackberry", "mobs:meatblock_raw", "animalworld:chicken_raw",
-		"livingfloatlands:ornithischiaraw", "livingfloatlands:largemammalraw",
-		"livingfloatlands:theropodraw", "livingfloatlands:sauropodraw",
+		"animalworld:rawfish", "mobs:meat_raw",
+		"animalworld:rabbit_raw", "xocean:fish_edible",
+		"animalworld:chicken_raw",
+		"mobs:meatblock_raw", "animalworld:chicken_raw",
 		"animalworld:raw_athropod", "animalworld:whalemeat_raw",
-		"animalworld:rabbit_raw", "nativevillages:chicken_raw", "mobs:meat_raw",
-		"animalworld:pork_raw", "people:mutton:raw"
+		"animalworld:rabbit_raw", "mobs:meat_raw",
+		"animalworld:pork_raw",
 	},
 	view_range = 12,
 	drops = {
@@ -110,11 +103,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:fox",
 		nodes = {
-			"default:permafrost", "mcl_core:snow", "default:permafrost_with_moss",
+			"default:permafrost", "default:permafrost_with_moss",
 			"default:permafrost_with_stones"
 		},
 		neighbors = {
-			"animalworld:animalworld_tundrashrub1", "mcl_core:sprucetree",
+			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",
 			"animalworld:animalworld_tundrashrub1",
 			"animalworld:animalworld_tundrashrub2",

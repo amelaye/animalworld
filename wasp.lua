@@ -80,8 +80,7 @@ mobs:register_egg("animalworld:wasp", S("Wasp"), "awasp.png")
 minetest.register_decoration({
 	deco_type = "simple",
 	place_on = {
-		"default:aspen_leaves", "mcl_trees:tree_birch", "mcl_core:birchleaves",
-		"mcl_trees:leaves_birch"
+		"default:aspen_leaves",
 	},
 	neighbors = {"animalworld:waspnest"},
 	sidelen = 16,

@@ -58,19 +58,13 @@ mobs:register_mob("animalworld:rat", {
 		"farming:garlic_bread", "farming:tomato_soup", "pie:brpd_0", "farming:bread",
 		"farming:bread_multigrain", "farming:spanish_potatoes", "farming:beetroot_soup",
 		"farming:blueberry_pie", "farming:porridge", "farming:bibimbap", "farming:burger",
-		"farming:paella", "farming:mac_and_cheese", "livingcaves:healingsoup",
+		"farming:paella", "farming:mac_and_cheese",
 		"farming:spaghetti", "animalworld:escargots", "farming:rhubarb_pie",
 		"farming:potato_omelet", "farming:potato_salad", "farming:corn_cob",
 		"farming:seed_hemp", "farming:seed_barley", "farming:seed_oat",
 		"farming:seed_cotton", "farming:seed_sunflower", "farming:seed_wheat",
-		"farming:seed_rye", "naturalbiomes:coconut", "naturalbiomes:coconut_slice",
-		"naturalbiomes:hazelnut", "naturalbiomes:hazelnut_cracked",
-		"farming:sunflower_seeds_toasted", "livingfloatlands:roasted_pine_nuts",
-		"livingfloatlands:giantforest_oaknut", "mcl_farming:wheat_seeds",
-		"livingfloatlands:giantforest_oaknut_cracked",
-		"livingfloatlands:coldsteppe_pine3_pinecone",
-		"livingfloatlands:coldsteppe_pine_pinecone",
-		"livingfloatlands:coldsteppe_pine2_pinecone"
+		"farming:seed_rye",
+		"farming:sunflower_seeds_toasted",
 	},
 	view_range = 10,
 })
@@ -80,8 +74,8 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:rat",
 		nodes = {
-			"mcl_core:stone", "default:stone", "default:mossycobble", "default:dirt",
-			"mcl_core:stone", "mcl_core:granite", "ethereal:dry_dirt"
+			"default:stone", "default:mossycobble", "default:dirt",
+			"ethereal:dry_dirt"
 		},
 		min_light = 0,
 		interval = 60,

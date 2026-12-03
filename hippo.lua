@@ -34,8 +34,7 @@ mobs:register_mob("animalworld:hippo", {
 	stay_near = {
 		{
 			"default:dry_grass_1", "default:dry_grass_2", "default:dry_grass_3",
-			"default:dry_grass_4", "mcl_core:dirt_with_grass", "mcl_core:acaciatree",
-			"mcl_trees:tree_acacia"
+			"default:dry_grass_4",
 		}, 6
 	},
 	drops = {
@@ -67,7 +66,7 @@ mobs:register_mob("animalworld:hippo", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 0,
 	view_range = 6,
@@ -78,12 +77,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:hippo",
 		nodes = {
-			"default:dry_dirt_with_dry_grass", "mcl_core:dirt_with_grass",
+			"default:dry_dirt_with_dry_grass",
 			"ethereal:grove_dirt"
 		},
 		neighbors = {
-			"group:grass", "group:normal_grass", "mcl_trees:leaves_acacia",
-			"mcl_core:acacialeaves", "mcl_core:acaciatree", "mcl_trees:tree_acacia"
+			"group:grass", "group:normal_grass",
 		},
 		min_light = 0,
 		interval = 60,

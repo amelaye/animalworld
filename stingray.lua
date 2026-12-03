@@ -31,11 +31,8 @@ mobs:register_mob("animalworld:stingray", {
 	jump_height = 0,
 	stay_near = {
 		{
-			"marinara:sand_with_alage", "mcl_ocean:bubble_coral", "mcl_ocean:tube_coral",
-			"mcl_ocean:fire_coral", "mcl_ocean:brain_coral", "mcl_ocean:seagrass_gravel",
-			"mcl_flowers:waterlily", "marinara:sand_with_seagrass",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay"
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay"
 		}, 5
 	},
 	drops = {
@@ -63,7 +60,6 @@ mobs:register_mob("animalworld:stingray", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"mcl_core:water_source", "mcl_core:water_flowing"
 	},
 	floats = 0,
 	view_range = 2,
@@ -74,11 +70,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:stingray",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "default:river_water_source",
-			"mcl_core:water_source", "mcl_core:water_flowing"
+			"default:water_source", "default:river_water_source",
 		},
 		neighbors = {
-			"naturalbiomes:palmbeach_sand", "mcl_core:sand", "mcl_core:gravel",
 			"default:sand"
 		},
 		min_light = 0,

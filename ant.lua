@@ -128,7 +128,7 @@ minetest.register_craft({
 
 minetest.register_decoration({
 	deco_type = "simple",
-	place_on = {"default:dirt_with_coniferous_litter", "mcl_core:podzol"},
+	place_on = {"default:dirt_with_coniferous_litter"},
 	sidelen = 16,
 	noise_params = {
 		offset = 0.0012,

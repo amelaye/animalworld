@@ -42,23 +42,17 @@ mobs:register_mob("animalworld:orangutan", {
 	jump_height = 6,
 	pushable = true,
 	follow = {
-		"farming:melon_8", "mcl_farming:beetroot_item", "mcl_farming:carrot_item",
-		"mcl_farming:melon_item", "mcl_farming:potato_item", "mcl_farming:pumpkin_item",
-		"mcl_farming:wheat_item", "mcl_farming:sweet_berry", "farming:pumpkin_8",
-		"ethereal:strawberry", "farming:blackberry", "naturalbiomes:blackberry",
-		"naturalbiomes:cowberry", "naturalbiomes:banana", "naturalbiomes:banana_bunch",
-		"farming:blueberries", "ethereal:orange", "livingdesert:figcactus_fruit",
-		"livingfloatlands:paleojungle_clubmoss_fruit", "ethereal:banana",
-		"livingdesert:date_palm_fruits", "farming:melon_slice", "naturalbiomes:wildrose",
-		"naturalbiomes:banana"
+		"farming:melon_8",
+		"farming:pumpkin_8",
+		"ethereal:strawberry", "farming:blackberry",
+		"farming:blueberries", "ethereal:orange",
+		"ethereal:banana",
+		"farming:melon_slice",
 	},
 	view_range = 10,
 	stay_near = {
 		{
-			"default:jungleleaves", "mcl_core:jungletree", "mcl_core:jungleleaves",
-			"mcl_trees:leaves_jungle", "mcl_trees:leaves_mangrove",
-			"naturalbiomes:bamboo_leaves", "naturalbiomes:bambooforest_groundgrass",
-			"livingjungle:samauma_trunk", "livingjungle:samauma_leaves"
+			"default:jungleleaves",
 		}, 5
 	},
 	drops = {
@@ -111,16 +105,9 @@ if not mobs.custom_spawn_animalworld then
 		name = "animalworld:orangutan",
 		nodes = {
 			"default:dirt_with_rainforest_litter", "default:jungleleaves",
-			"naturalbiomes:bambooforest_litter", "livingjungle:jungleground",
-			"livingjungle:leafyjungleground", "mcl_core:dirt_with_grass"
 		},
 		neighbors = {
-			"default:jungletree", "mcl_core:jungletree", "mcl_trees:tree_jungle",
-			"mcl_core:jungleleaves", "mcl_trees:leaves_jungle",
-			"mcl_trees:leaves_mangrove", "livingjungle:alocasia",
-			"livingjungle:flamingoflower", "livingjungle:samauma_trunk",
-			"naturalbiomes:bambooforest_groundgrass",
-			"naturalbiomes:bambooforest_groundgrass2"
+			"default:jungletree",
 		},
 		min_light = 0,
 		interval = 60,
@@ -138,8 +125,7 @@ if not mobs.custom_spawn_animalworld then
 					"default:dry_dirt_with_dry_grass",
 					"default:dirt_with_rainforest_litter",
 					"default:jungleleaves",
-					"naturalbiomes:bambooforest_litter",
-					"livingjungle:jungleground", "livingjungle:leafyjungleground"})
+					})
 
 			if nods and #nods > 0 then
 

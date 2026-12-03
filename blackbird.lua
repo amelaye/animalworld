@@ -31,23 +31,15 @@ mobs:register_mob("animalworld:blackbird", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "player",
 		"animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 4,
 	stay_near = {
 		{
 			"default:tree", "default:leaves", "flowers:dandelion_yellow",
-			"default:bush_leaves", "default:grass_1", "naturalbiomes:heath_grass",
-			"naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3",
-			"naturalbiomes:heatherflower", "naturalbiomes:heatherflower2",
-			"naturalbiomes:heatherflower3"
+			"default:bush_leaves", "default:grass_1",
 		}, 6
 	},
 	drops = {
@@ -80,9 +72,9 @@ mobs:register_mob("animalworld:blackbird", {
 	fly_in = {"air"},
 	floats = 0,
 	follow = {
-		"fishing:bait:worm", "farming:seed_wheat", "farming:seed_rice",
+		"farming:seed_wheat", "farming:seed_rice",
 		"farming:seed_oat", "ethereal:pine_nuts", "ethereal:worm",
-		"naturalbiomes:blackberry", "animalworld:bugice", "animalworld:termitequeen",
+		"animalworld:bugice", "animalworld:termitequeen",
 		"animalworld:notoptera", "animalworld:anteggs_raw", "farming:seed_hemp",
 		"farming:seed_barley", "farming:seed_oat", "farming:seed_cotton",
 		"farming:seed_sunflower", "farming:seed_wheat", "farming:seed_rye"
@@ -102,13 +94,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:blackbird",
 		nodes = {
-			"mcl_core:dirt_with_grass", "default:dirt_with_grass",
-			"naturalbiomes:heath_litter"
+			"default:dirt_with_grass",
 		},
 		neighbors = {
-			"group:grass", "group:normal_grass", "naturalbiomes:heath_grass",
-			"naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3",
-			"naturalbiomes:heatherflower"
+			"group:grass", "group:normal_grass",
 		}, 
 		min_light = 0,
 		interval = 60,

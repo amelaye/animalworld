@@ -32,22 +32,15 @@ mobs:register_mob("animalworld:toucan", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "animalworld:wolf",
-		"animalworld:panda", "animalworld:stingray", "marinaramobs:jellyfish",
-		"marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
+		"animalworld:panda", "animalworld:stingray",
 	},
 	jump_height = 4,
 	stay_near = {
 		{
-			"default:acacia_tree", "mcl_core:jungletree", "mcl_core:jungleleaves",
-			"mcl_trees:leaves_jungle", "mcl_trees:leaves_mangrove",
+			"default:acacia_tree",
 			"default:acacia_leaves", "default:jungleleaves", "default:jungletree",
-			"livingjungle:samauma_trunk", "livingjungle:samauma_leaves"
 		}, 5
 	},
 	drops = {
@@ -78,12 +71,10 @@ mobs:register_mob("animalworld:toucan", {
 	fly_in = {"air"},
 	floats = 0,
 	follow = {
-		"fishing:bait:worm", "mcl_farming:beetroot_item", "mcl_farming:carrot_item",
-		"mcl_farming:melon_item", "mcl_farming:potato_item", "mcl_farming:pumpkin_item",
-		"mcl_farming:wheat_item", "mcl_farming:sweet_berry", "ethereal:worm",
+		"ethereal:worm",
 		"farming:melon_slice", "farming:pineapple", "ethereal:banana", "ethereal:orange",
-		"farming:grapes", "livingdesert:date_palm_fruits", "livingdesert:figcactus_fruit",
-		"animalworld:cockroach", "bees:frame_full", "animalworld:fishfood",
+		"farming:grapes",
+		"animalworld:cockroach", "animalworld:fishfood",
 		"animalworld:ant", "animalworld:termite", "animalworld:bugice",
 		"animalworld:termitequeen", "animalworld:notoptera", "animalworld:anteggs_raw"
 	},
@@ -102,15 +93,11 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:toucan",
 		nodes = {
-			"mcl_core:dirt_with_grass", "default:dirt_with_rainforest_litter",
-			"livingjungle:jungleground", "livingjungle:leafyjungleground",
+			"default:dirt_with_rainforest_litter",
 			"ethereal:grove_dirt"
 		},
 		neighbors = {
-			"default:jungletree", "default:jungleleaves", "mcl_core:jungletree",
-			"mcl_core:jungleleaves", "mcl_trees:leaves_jungle",
-			"mcl_trees:leaves_mangrove", "livingjungle:alocasia",
-			"livingjungle:flamingoflower", "livingjungle:samauma_trunk"
+			"default:jungletree", "default:jungleleaves",
 		},
 		min_light = 0,
 		interval = 60,

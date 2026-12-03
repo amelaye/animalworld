@@ -32,15 +32,6 @@ mobs:register_mob("animalworld:ibex", {
 	jump_height = 6,
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
 	do_custom = animalworld.respect_fences, -- no landing on fences after a jump
-	stay_near = {
-		{
-			"naturalbiomes:alpine_grass1", "naturalbiomes:alpine_grass2",
-			"naturalbiomes:alpine_grass3", "naturalbiomes:alpine_dandelion",
-			"naturalbiomes:alpine_edelweiss", "naturalbiomes:med_flower2",
-			"naturalbiomes:med_grass1", "naturalbiomes:med_grass2",
-			"naturalbiomes:med_flower3"
-		}, 6
-	},
 	drops = {
 		{name = "mobs:meat_raw", chance = 1, min = 1, max = 1},
 	},
@@ -66,15 +57,9 @@ mobs:register_mob("animalworld:ibex", {
 		die_rotate = true,
 	},
 	follow = {
-		"default:apple", "mcl_flowers:tallgrass", "mcl_core:deadbush",
-		"mcl_bamboo:bamboo", "default:dry_dirt_with_dry_grass", "farming:seed_wheat",
-		"default:junglegrass", "farming:seed_oat", "naturalbiomes:savannagrass",
-		"naturalbiomes:savannagrassmall", "naturalbiomes:savanna_flowergrass",
-		"naturalbiomes:alpine_grass1", "naturalbiomes:alpine_grass2",
-		"naturalbiomes:alpine_grass3", "naturalbiomes:alpine_dandelion",
-		"naturalbiomes:med_flower1", "naturalbiomes:med_flower3",
-		"naturalbiomes:med_flower2", "naturalbiomes:med_grass1",
-		"naturalbiomes:med_grass2"
+		"default:apple",
+		"default:dry_dirt_with_dry_grass", "farming:seed_wheat",
+		"default:junglegrass", "farming:seed_oat",
 	},
 	view_range = 10,
 	replace_rate = 10,
@@ -94,21 +79,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:ibex",
 		nodes = {
-			"naturalbiomes:alpine_litter", "naturalbiomes:mediterran_litter",
-			"mcl_core:stone", "mcl_core:granite", "mcl_core:dirt_with_grass",
 			"default:stone",
 			"default:snow", "default:permafrost_with_stones"
 		},
 		neighbors = {
-			"naturalbiomes:med_grass1", "mcl_farming:sweet_berry_bush_3",
-			"mcl_core:sprucetree", "mcl_trees:tree_spruce", "mcl_trees:leaves_spruce",
-			"mcl_core:tree", "mcl_trees:leaves_oak", "mcl_trees:leaves_dark_oak",
-			"mcl_core:leaves", "mcl_core:birchleaves", "mcl_core:darkleaves",
-			"mcl_core:spruceleaves", "naturalbiomes:med_grass2",
-			"naturalbiomes:med_grass3", "naturalbiomes:med_grass4",
-			"naturalbiomes:med_flower1", "naturalbiomes:med_flower3",
-			"naturalbiomes:alpine_grass1", "naturalbiomes:alpine_grass2",
-			"naturalbiomes:alpine_grass3",
 			"default:snow"
 		},
 		min_light = 0,
@@ -124,7 +98,6 @@ if not mobs.custom_spawn_animalworld then
 			local nods = minetest.find_nodes_in_area_under_air(
 				{x = pos.x - 4, y = pos.y - 3, z = pos.z - 4},
 				{x = pos.x + 4, y = pos.y + 3, z = pos.z + 4}, {
-					"naturalbiomes:alpine_litter", "naturalbiomes:mediterran_litter",
 					"default:snow", "default:permafrost_with_stones"})
 
 			if nods and #nods > 0 then

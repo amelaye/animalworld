@@ -29,27 +29,20 @@ mobs:register_mob("animalworld:anteater", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "animalworld:wolf",
-		"animalworld:panda", "animalworld:stingray", "marinaramobs:jellyfish",
-		"marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
+		"animalworld:panda", "animalworld:stingray",
 	},
 	jump_height = 3,
 	pushable = true,
 	follow = {
-		"fishing:bait:worm", "bees:frame_full", "ethereal:worm", "animalworld:ant",
+		"ethereal:worm", "animalworld:ant",
 		"animalworld:termitequeen", "animalworld:termite", "animalworld:anteggs_raw"
 	},
 	view_range = 10,
 	stay_near = {
 		{
-			"default:jungletree", "default:junglegrass", "livingjungle::grass2",
-			"livingjungle::grass1", "livingjungle:alocasia",
-			"livingjungle:flamingoflower"
+			"default:jungletree", "default:junglegrass",
 		}, 6
 	},
 	drops = {
@@ -85,7 +78,7 @@ mobs:register_mob("animalworld:anteater", {
 })
 
 
-local spawn_on = {"mcl_core:podzol", "default:dirt_with_rainforest_litter"}
+local spawn_on = {"default:dirt_with_rainforest_litter"}
 
 if minetest.get_mapgen_setting("mg_name") ~= "v6" then
 	table.insert(spawn_on, "default:dry_dirt_with_dry_grass")
@@ -98,21 +91,13 @@ if minetest.get_modpath("ethereal") then
 	}
 end
 
-if core.get_modpath("livingjungle") then
-	table.insert(spawn_on, "livingjungle:jungleground")
-	table.insert(spawn_on, "livingjungle:leafyjungleground")
-end
-
-if core.get_modpath("mcl_core") then
-	spawn_on = {"mcl_core:podzol", "mcl_core:dirt_with_grass"}
-end
 	
 if not mobs.custom_spawn_animalworld then
 
 	mobs:spawn({
 		name = "animalworld:anteater",
 		nodes = spawn_on,
-		neighbors = {"default:jungletree", "mcl_core:jungletree"},
+		neighbors = {"default:jungletree"},
 		min_light = 0,
 		interval = 1,
 		chance = 2000,

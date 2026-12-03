@@ -24,7 +24,7 @@ mobs:register_mob("animalworld:goby", {
 	fly = true,
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	fall_speed = 0,
 	runaway = true,
@@ -33,14 +33,9 @@ mobs:register_mob("animalworld:goby", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:divingbeetle", "animalworld:scorpion",
 		"animalworld:polarbear", "animalworld:leopardseal", "animalworld:stellerseagle",
 		"player", "animalworld:wolf", "animalworld:panda", "animalworld:stingray",
-		"marinaramobs:jellyfish", "marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
 	},
 	jump_height = 0,
 	drops = {
@@ -54,14 +49,9 @@ mobs:register_mob("animalworld:goby", {
 	fear_height = 2,
 	stay_near = {
 		{
-			"marinara:sand_with_alage", "marinara:sand_with_seagrass",
-			"mcl_ocean:bubble_coral", "mcl_ocean:tube_coral", "mcl_ocean:fire_coral",
-			"mcl_ocean:brain_coral", "mcl_ocean:seagrass_gravel",
-			"default:sand_with_kelp", "marinara:sand_with_kelp", "marinara:reed_root",
-			"flowers:waterlily_waving", "naturalbiomes:waterlily", "default:clay",
-			"marinara:softcoral_red", "marinara:softcoral_white",
-			"marinara:softcoral_green", "marinara:softcoral_white",
-			"marinara:softcoral_green", "default:coral_cyan", "default:coral_pink",
+			"default:sand_with_kelp",
+			"flowers:waterlily_waving", "default:clay",
+			"default:coral_cyan", "default:coral_pink",
 			"default:coral_green"
 		}, 4
 	},
@@ -81,7 +71,7 @@ mobs:register_mob("animalworld:goby", {
 	},
 	floats = 0,
 	follow = {
-		"ethereal:worm", "seaweed", "fishing:bait_worm",
+		"ethereal:worm", "seaweed",
 		"animalworld:ant", "animalworld:termite", "animalworld:fishfood"
 	},
 	view_range = 5,
@@ -99,12 +89,10 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:goby",
 		nodes = {
-			"mcl_core:water_source", "default:water_source", "default:river_water_source"
+			"default:water_source", "default:river_water_source"
 		},
 		neighbors = {
 			"default:coral_cyan", "default:coral_green", "default:coral_pink",
-			"mcl_ocean:bubble_coral", "mcl_ocean:tube_coral", "mcl_ocean:fire_coral",
-			"mcl_ocean:brain_coral", "mcl_ocean:seagrass_gravel"
 		},
 		min_light = 0,
 		interval = 30,

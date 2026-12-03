@@ -27,7 +27,7 @@ read_globals = {
 	"default", "stairs", "walls", "doors", "screwdriver", "creative", "dye",
 	"bucket", "xpanes", "beds", "fire", "tnt", "player_api",
 	-- VoxeLibre / MineClone (optionnel)
-	"mcl_sounds", "mcl_core",
+	"mcl_sounds",
 	-- Dépendances optionnelles
 	"hunger_ng", "farming", "ethereal",
 }

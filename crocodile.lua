@@ -33,11 +33,7 @@ mobs:register_mob("animalworld:crocodile", {
 	stay_near = {
 		{
 			"default:dry_grass_1", "default:dry_grass_2", "default:dry_grass_3",
-			"default:dry_grass_4", "livingjungle::grass2", "livingjungle::grass1",
-			"livingjungle:alocasia", "livingjungle:flamingoflower",
-			"naturalbiomes:ourback_grass", "naturalbiomes:ourback_grass3",
-			"naturalbiomes:ourback_grass2", "naturalbiomes:ourback_grass4",
-			"naturalbiomes:ourback_grass5"
+			"default:dry_grass_4",
 		}, 6
 	},
 	drops = {
@@ -66,7 +62,7 @@ mobs:register_mob("animalworld:crocodile", {
 	},
 	fly_in = {
 		"default:water_source", "default:river_water_source", "default:water_flowing",
-		"default:river_water_flowing", "mcl_core:water_source", "mcl_core:water_flowing"
+		"default:river_water_flowing",
 	},
 	floats = 0,
 	view_range = 12,
@@ -77,10 +73,9 @@ if not mobs.custom_spawn_animalworld then
 	mobs:spawn({
 		name = "animalworld:crocodile",
 		nodes = {
-			"default:dry_dirt_with_dry_grass", "mcl_core:acaciatree",
-			"mcl_trees:tree_acacia", "default:dirt_with_rainforest_litter",
-			"naturalbiomes:outback_litter", "livingjungle:jungleground",
-			"livingjungle:leafyjungleground", "ethereal:grove_dirt"
+			"default:dry_dirt_with_dry_grass",
+			"default:dirt_with_rainforest_litter",
+			"ethereal:grove_dirt"
 		},
 		neighbors = {"group:grass", "group:normal_grass"},
 		min_light = 0,

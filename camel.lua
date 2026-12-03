@@ -33,14 +33,9 @@ mobs:register_mob("animalworld:camel", {
 		"animalworld:spider", "animalworld:spidermale", "animalworld:shark",
 		"animalworld:hyena", "animalworld:kobra", "animalworld:monitor",
 		"animalworld:snowleopard", "animalworld:volverine",
-		"livingfloatlands:deinotherium", "livingfloatlands:carnotaurus",
-		"livingfloatlands:lycaenops", "livingfloatlands:smilodon",
-		"livingfloatlands:tyrannosaurus", "livingfloatlands:velociraptor",
 		"animalworld:divingbeetle", "animalworld:scorpion", "animalworld:polarbear",
 		"animalworld:leopardseal", "animalworld:stellerseagle", "animalworld:wolf",
-		"animalworld:panda", "animalworld:stingray", "marinaramobs:jellyfish",
-		"marinaramobs:octopus", "livingcavesmobs:biter",
-		"livingcavesmobs:flesheatingbacteria"
+		"animalworld:panda", "animalworld:stingray",
 	},
 	jump_height = 3,
 	pushable = true,
@@ -48,32 +43,19 @@ mobs:register_mob("animalworld:camel", {
 		"default:dry_shrub", "default:grass_1", "ethereal:dry_shrub",
 		"farming:seed_wheat", "farming:seed_rye", "default:junglegrass",
 		"farming:melon_8", "farming:pumpkin_8", "ethereal:strawberry",
-		"farming:blackberry", "naturalbiomes:blackberry", "naturalbiomes:cowberry",
-		"naturalbiomes:banana", "naturalbiomes:banana_bunch", "farming:blueberries",
-		"ethereal:orange", "livingdesert:figcactus_fruit",
-		"livingfloatlands:paleojungle_clubmoss_fruit", "ethereal:banana",
-		"livingdesert:date_palm_fruits", "farming:melon_slice", "naturalbiomes:wildrose",
-		"naturalbiomes:banana", "default:dry_grass_1", "default:dry_grass_2",
+		"farming:blackberry",
+		"farming:blueberries",
+		"ethereal:orange",
+		"ethereal:banana",
+		"farming:melon_slice",
+		"default:dry_grass_1", "default:dry_grass_2",
 		"default:dry_grass_3", "default:grass_1", "default:grass_2", "default:grass_3",
 		"default:grass_4", "default:grass_5", "default:marram_grass_1",
 		"default:marram_grass_2", "default:marram_grass_3", "default:coldsteppe_grass_1",
 		"default:coldsteppe_grass_2", "default:coldsteppe_grass_3",
 		"default:coldsteppe_grass_4", "default:coldsteppe_grass_5",
-		"default:coldsteppe_grass_6", "naturalbiomes:savanna_grass1",
-		"naturalbiomes:savanna_grass2", "mcl_flowers:tallgrass", "mcl_core:deadbush",
-		"mcl_bamboo:bamboo", "naturalbiomes:savanna_grass3",
-		"naturalbiomes:outback_grass1", "naturalbiomes:outback_grass2",
-		"naturalbiomes:outback_grass3", "naturalbiomes:outback_grass4",
-		"naturalbiomes:outback_grass5", "naturalbiomes:outback_grass6",
-		"naturalbiomes:med_grass1", "naturalbiomes:med_grass2",
-		"naturalbiomes:heath_grass1", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:alpine_grass1",
-		"naturalbiomes:alpine_grass2", "naturalbiomes:heath_grass2",
-		"naturalbiomes:heath_grass3", "naturalbiomes:", "naturalbiomes:",
-		"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2",
-		"naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4",
-		"naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6",
-		"naturalbiomes:bushland_grass7", "group:grass", "group:normal_grass"
+		"default:coldsteppe_grass_6",
+		"group:grass", "group:normal_grass"
 	},
 	view_range = 7,
 	drops = {
@@ -87,10 +69,7 @@ mobs:register_mob("animalworld:camel", {
 	fear_height = 2,
 	stay_near = {
 		{
-			"livingdesert:date_palm_leaves", "mcl_flowers:tallgrass", "mcl_core:deadbush",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4"
+			"default:dry_shrub",
 		}, 5
 	},
 	animation = {
@@ -119,11 +98,6 @@ mobs:register_mob("animalworld:camel", {
 
 local spawn_on = {"default:desert_sand", "default:sandstone"}
 
-if core.get_modpath("mcl_core") then
-	table.insert(spawn_on, "mcl_core:sand")
-	table.insert(spawn_on, "mcl_core:redsand")
-end
-
 if minetest.get_modpath("ethereal") then
 	table.insert(spawn_on, "ethereal:dry_dirt")
 end
@@ -133,10 +107,7 @@ if not mobs.custom_spawn_animalworld then
 		name = "animalworld:camel",
 		nodes = spawn_on,
 		neighbors = {
-			"livingdesert:date_palm_leaves", "mcl_core:deadbush", "mcl_core:cactus",
-			"livingdesert:yucca", "default:dry_shrub", "livingdesert:figcactus_trunk",
-			"livingdesert:coldsteppe_grass1", "livingdesert:cactus",
-			"livingdesert:cactus3", "livingdesert:cactus2", "livingdesert:cactus4",
+			"default:dry_shrub",
 			"default:cactus"
 		},
 		min_light = 0,
