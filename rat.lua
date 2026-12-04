@@ -1,6 +1,11 @@
 
 local S = minetest.get_translator("animalworld")
 
+-- mobs_animal adds the rat: animalworld only keeps its cooked rat (see init.lua)
+if animalworld.in_mobs_animal("rat") then
+	mobs:alias_mob("animalworld:rat", "mobs_animal:rat")
+else
+
 mobs:register_mob("animalworld:rat", {
 	type = "animal",
 	stepheight = 0.6, -- higher lets the engine lift it over fences (1 node high)
@@ -89,6 +94,8 @@ end
 
 mobs:register_egg("animalworld:rat", S("Rat"), "arat.png")
 
+end -- not in mobs_animal
+
 
 -- cooked rat, yummy!
 minetest.register_craftitem(":animalworld:rat_cooked", {
@@ -98,9 +105,11 @@ minetest.register_craftitem(":animalworld:rat_cooked", {
 	groups = {food_rat = 1, food_meat = 1, flammable = 2},
 })
 
+if not animalworld.in_mobs_animal("rat") then -- mobs_animal cooks its own rat
 minetest.register_craft({
 	type = "cooking",
 	output = "animalworld:rat_cooked",
 	recipe = "animalworld:rat",
 	cooktime = 5,
 })
+end

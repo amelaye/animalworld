@@ -393,6 +393,33 @@ if animalworld.dangerous_type == "animal" then
 	end
 end
 
+-- Animals that mobs_animal also adds (panda, rat): when its own is enabled, animalworld leaves them out and
+-- turns the existing ones (and their eggs) into the mobs_animal ones
+
+animalworld.in_mobs_animal = function(mob)
+	return minetest.get_modpath("mobs_animal") ~= nil
+		and minetest.settings:get_bool("mobs_animal." .. mob) ~= false
+end
+
+-- Spawn rules of each animal, kept for the animal book (bestiary.lua)
+
+animalworld.spawn_rules = {}
+
+local mobs_spawn = mobs.spawn
+
+mobs.spawn = function(self, def)
+
+	if type(def) == "table" and def.name then
+
+		local rules = animalworld.spawn_rules[def.name] or {}
+
+		rules[#rules + 1] = def
+		animalworld.spawn_rules[def.name] = rules
+	end
+
+	return mobs_spawn(self, def)
+end
+
 -- Animals
 
 dofile(path .. "seal.lua")
@@ -469,7 +496,11 @@ dofile(path .. "goose.lua")
 dofile(path .. "ibex.lua")
 dofile(path .. "marmot.lua")
 dofile(path .. "wolf.lua")
-dofile(path .. "panda.lua")
+if animalworld.in_mobs_animal("panda") then
+	mobs:alias_mob("animalworld:panda", "mobs_animal:panda")
+else
+	dofile(path .. "panda.lua")
+end
 dofile(path .. "hermitcrab.lua")
 dofile(path .. "cockatoo.lua")
 dofile(path .. "parrot.lua")
@@ -515,6 +546,12 @@ end
 if mobs.custom_spawn_animalworld then
 	dofile(path .. "spawn.lua")
 end
+
+mobs.spawn = mobs_spawn
+
+-- Load the animal book
+
+dofile(path .. "bestiary.lua")
 
 
 print ("[MOD] Wilhelmines Animal World loaded")
