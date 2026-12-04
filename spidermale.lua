@@ -10,6 +10,7 @@ mobs:register_mob("animalworld:spidermale", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.arachnids, -- not against its own family
 	attack_animals = true,
 	reach = 1,
 	damage = 2,

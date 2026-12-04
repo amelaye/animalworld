@@ -351,7 +351,10 @@ local function hostility(def)
 		if #prey > 0 then
 			h.lines[#h.lines + 1] = icon("animalworld_book_paw.png") .. hesc(S("It hunts: @1", table.concat(prey, ", ")))
 		elseif def.attack_animals then
-			h.lines[#h.lines + 1] = icon("animalworld_book_paw.png") .. hesc(S("It hunts other animals."))
+			-- attack_ignore: its family (animalworld.families) is spared
+			local t = def.attack_ignore and S("It hunts other animals, but spares its own family.")
+				or S("It hunts other animals.")
+			h.lines[#h.lines + 1] = icon("animalworld_book_paw.png") .. hesc(t)
 		end
 		if def.group_attack then
 			h.lines[#h.lines + 1] = icon("animalworld_book_paw.png") .. hesc(S("Its group comes to help."))

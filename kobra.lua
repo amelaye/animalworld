@@ -17,6 +17,7 @@ mobs:register_mob("animalworld:kobra", {
 	arrow = "animalworld:snakepoison",
 	shoot_offset = 0.8,
 	attack_animals = true,
+	attack_ignore = animalworld.families.snakes, -- not against its own family
 	reach = 2,
 	damage = 8,
 	hp_min = 20,

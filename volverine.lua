@@ -10,6 +10,7 @@ mobs:register_mob("animalworld:volverine", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.mustelids, -- not against its own family
 	reach = 2,
 	damage = 12,
 	hp_min = 15,

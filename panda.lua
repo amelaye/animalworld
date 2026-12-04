@@ -10,6 +10,7 @@ mobs:register_mob("animalworld:panda", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.bears, -- not against its own family
 	reach = 2,
 	damage = 5,
 	hp_min = 35,

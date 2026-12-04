@@ -401,6 +401,25 @@ animalworld.in_mobs_animal = function(mob)
 		and minetest.settings:get_bool("mobs_animal." .. mob) ~= false
 end
 
+-- Families: the animals of a family do not attack each other (attack_ignore, used by the predators of
+-- each family), they attack the other animals only. Also lists the mobs_animal relatives (panda, kitten...)
+
+animalworld.families = {
+	birds = {
+		"animalworld:blackbird", "animalworld:blackgrouse", "animalworld:cockatoo", "animalworld:goose",
+		"animalworld:nandu", "animalworld:owl", "animalworld:parrot", "animalworld:parrotflying",
+		"animalworld:puffin", "animalworld:roadrunner", "animalworld:robin", "animalworld:stellerseagle",
+		"animalworld:toucan", "animalworld:vulture", "mobs_animal:chicken", "mobs_animal:penguin",
+	},
+	bears = {"animalworld:bear", "animalworld:polarbear", "animalworld:panda", "mobs_animal:panda"},
+	cats = {"animalworld:tiger", "animalworld:snowleopard", "mobs_animal:kitten"},
+	canids = {"animalworld:wolf", "animalworld:fox"},
+	arachnids = {"animalworld:spider", "animalworld:spidermale", "animalworld:scorpion"},
+	snakes = {"animalworld:kobra", "animalworld:viper"},
+	seals = {"animalworld:leopardseal", "animalworld:seal"},
+	mustelids = {"animalworld:volverine", "animalworld:otter"},
+}
+
 -- Spawn rules of each animal, kept for the animal book (bestiary.lua)
 
 animalworld.spawn_rules = {}

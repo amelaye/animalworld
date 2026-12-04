@@ -9,6 +9,7 @@ mobs:register_mob("animalworld:owl", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.birds, -- not against its own family
 	reach = 2,
 	damage = 3,
 	hp_min = 5,

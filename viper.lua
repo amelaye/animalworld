@@ -10,6 +10,7 @@ mobs:register_mob("animalworld:viper", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.snakes, -- not against its own family
 	reach = 2,
 	damage = 6,
 	hp_min = 10,

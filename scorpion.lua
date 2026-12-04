@@ -8,6 +8,7 @@ mobs:register_mob("animalworld:scorpion", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.arachnids, -- not against its own family
 	reach = 2,
 	damage = 10,
 	hp_min = 5,

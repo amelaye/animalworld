@@ -9,6 +9,7 @@ mobs:register_mob("animalworld:stellerseagle", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.birds, -- not against its own family
 	owner_loyal = true,
 	reach = 2,
 	damage = 6,

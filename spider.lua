@@ -13,6 +13,7 @@ mobs:register_mob("animalworld:spider", {
 	arrow = "animalworld:silk_arrow",
 	shoot_offset = 0.15,
 	attack_animals = true,
+	attack_ignore = animalworld.families.arachnids, -- not against its own family
 	reach = 6,
 	damage = 6,
 	hp_min = 10,

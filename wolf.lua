@@ -11,6 +11,7 @@ mobs:register_mob("animalworld:wolf", {
 	passive = false,
 	attack_type = "dogfight",
 	attack_animals = true,
+	attack_ignore = animalworld.families.canids, -- not against its own family
 	reach = 2,
 	damage = 9,
 	hp_min = 25,

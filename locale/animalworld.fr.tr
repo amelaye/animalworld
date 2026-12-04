@@ -397,6 +397,7 @@ Formidable=Redoutable
 It fights back when hit.=Il riposte si on le frappe.
 It also attacks players who come within @1 blocks, unprovoked.=Il attaque aussi les joueurs qui passent à moins de @1 blocs, sans être provoqué.
 It hunts other animals.=Il chasse les autres animaux.
+It hunts other animals, but spares its own family.=Il chasse les autres animaux, mais épargne sa propre famille.
 It hunts: @1=Il chasse : @1
 @1 health points=@1 points de vie
 Giraffe=Girafe
