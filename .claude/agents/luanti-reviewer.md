@@ -2,6 +2,7 @@
 name: luanti-reviewer
 description: Relecteur de code Lua/Luanti du mod animalworld, en lecture seule. À utiliser après des modifications (ou sur une mise à jour venue de l'amont Codeberg) pour trouver bugs, mobs qui ne peuvent plus apparaître, problèmes de performance serveur, violations des conventions du mod et risques de compatibilité avec Minetest Game, Mobs Redo et les versions de Luanti.
 tools: Read, Grep, Glob, Bash, Skill
+model: sonnet
 skills: animalworld-conventions
 ---
 

@@ -278,7 +278,14 @@ core.register_on_mods_loaded(function()
 			if def._cmi_is_mob and type(def.follow) == "table" and #def.follow > 0 then
 				local ok = false
 				for _, it in ipairs(def.follow) do
-					if it:find("^group:") or core.registered_items[resolve(it)] then
+					local grp = it:match("^group:(.+)$")
+					local found = false
+					if grp then -- un groupe ne compte que si un objet de ce groupe existe
+						for _, idef in pairs(core.registered_items) do
+							if (idef.groups or {})[grp] then found = true break end
+						end
+					end
+					if found or core.registered_items[resolve(it)] then
 						ok = true
 						break
 					end

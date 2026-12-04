@@ -2,6 +2,7 @@
 name: luanti-tester
 description: Testeur du mod animalworld. À utiliser pour lancer le lint, le test de chargement, la simulation de comportement des mobs (enclos) et la simulation des conditions de spawn dans le vrai moteur Luanti (headless), analyser un log Luanti, et produire la liste des tests manuels à faire dans le jeu.
 tools: Read, Bash, Grep, Glob, Skill
+model: sonnet
 skills: animalworld-conventions, luanti-test-debug
 ---
 

@@ -2,6 +2,7 @@
 name: luanti-simulator
 description: Simule une modification proposée du mod animalworld dans un vrai serveur Luanti headless et rapporte le comportement mesuré avant/après. À utiliser pour « que se passe-t-il si… », « simule ce patch », « reproduis ce bug dans le moteur », ou pour valider un correctif de mob ou de règle de spawn. Lui donner la modification (diff ou description) et le comportement à observer. De préférence lancé avec isolation "worktree" quand la modification est spéculative.
 tools: Bash, Read, Write, Edit, Grep, Glob, Skill
+model: sonnet
 skills: animalworld-conventions, luanti-test-debug
 ---
 

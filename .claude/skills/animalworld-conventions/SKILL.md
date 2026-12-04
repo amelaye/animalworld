@@ -70,6 +70,15 @@ mobs:register_egg("animalworld:seal", S("Seal"), "aseal.png")
 - Insectes terrestres ou volants qui doivent rester au sec : `water_damage = 0` + `do_custom = animalworld.avoid_water` (défini dans init.lua, utilisé par ant, termite, locust, mosquito, wasp, dragonfly). Un mob qui a déjà un `do_custom` doit appeler `animalworld.avoid_water(self, dtime)` depuis le sien.
 - `on_spawn` qui fait apparaître un troupeau : utiliser `mobs:add_mob(pos, {name = …, child = …})`, et des noms de nœuds exacts (`"default:ice"`, pas `"default_ice"`).
 
+## Doublons avec mobs_animal
+Le panda et le rat existent aussi dans mobs_animal (installé sur Minerland). Si mobs_animal est présent et que son animal n'est pas désactivé (`mobs_animal.panda` / `mobs_animal.rat`), `animalworld.in_mobs_animal()` (init.lua) fait sauter le mob d'animalworld (enregistrement, spawn, œuf, et la cuisson du rat) et `mobs:alias_mob` convertit les anciens en ceux de mobs_animal. Le rat cuit (`animalworld:rat_cooked`) reste enregistré.
+
+## Livre des animaux (`bestiary.lua`)
+Objet `animalworld:bestiary` (livre + plume, `/animaux`, bouton Unified Inventory). Couverture `textures/animalworld_book_cover.png` assortie au livre de quêtes. Les faits viennent des mobs enregistrés et des règles de spawn relevées dans init.lua (`animalworld.spawn_rules`) ; seuls nom scientifique, classe et reproduction sont écrits dans la table `ANIMALS` (et les hauteurs de spawn de mobs_animal). Un nouvel animal = une ligne dans `ANIMALS` + son nom dans les 3 `.tr`. Hostilité : lit `enable_peaceful_player` (Minerland : aucune attaque à vue).
+
+## Familles (pas d'attaque entre congénères)
+`animalworld.families` (init.lua) : birds, bears, cats, canids, arachnids, snakes, seals, mustelids (avec les parents de mobs_animal : panda, chaton, poule, manchot). Tout prédateur (`attack_animals = true`) de la liste a `attack_ignore = animalworld.families.<famille>` ; il attaque toujours les autres animaux. Un nouveau prédateur ou un nouveau membre : l'ajouter à sa famille, vérifier avec `sim.sh kin` et `sim.sh birds`.
+
 ## Règles
 - **Fins de ligne** : presque tous les fichiers de mobs sont en **CRLF** (Windows), `init.lua` est en LF. Garder le format du fichier : un remplacement avec `sed`/`perl` qui avale `\r` ou ajoute `\n` mélange les deux et pollue les diffs. Contrôle : `grep -c $'\r$' f.lua` doit valoir le nombre de lignes (CRLF) ou 0 (LF).
 - **Une seule globale écrite** : `animalworld`. Exception : `mobs.custom_spawn_animalworld` (vrai si `spawn.lua` existe). Le code utilise `minetest.*` ; garder le style du fichier (`core.*` accepté dans du code neuf).
