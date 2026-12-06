@@ -147,6 +147,105 @@ animalworld.keep_clear = function(self)
 	self:set_velocity(self.walk_velocity)
 end
 
+-- Walking animals pass through each other (see respect_fences), so keep them
+-- apart softly instead: an animal that overlaps another mob (its collision box,
+-- seen from above, at the same height) slides sideways away from it. Only
+-- horizontal: they never stand on each other's backs again. The push is added
+-- each time Mobs Redo sets the velocity, and kept up to date between those.
+
+local mob_set_velocity = mobs.mob_class.set_velocity
+local MAX_PUSH = 1.5
+
+local function separation(self)
+
+	local pos = self.object:get_pos() ; if not pos then return 0, 0 end
+	local cb = self.prop.collisionbox
+	local half = (cb[4] - cb[1]) / 2
+	local push_x, push_z = 0, 0
+
+	for _, obj in ipairs(minetest.get_objects_inside_radius(pos, half + 1.5)) do
+
+		local ent = obj:get_luaentity()
+		local ocb = ent and ent ~= self and ent._cmi_is_mob and ent.prop
+				and ent.prop.collisionbox
+		local p = ocb and (ent.health or 0) > 0 and not obj:get_attach()
+				and obj:get_pos()
+
+		if p and pos.y + cb[2] < p.y + ocb[5] and p.y + ocb[2] < pos.y + cb[5] then
+
+			local reach = half + (ocb[4] - ocb[1]) / 2
+			local dx, dz = pos.x - p.x, pos.z - p.z
+			local dist_sq = dx * dx + dz * dz
+
+			if dist_sq < reach * reach then
+
+				local dist = math.sqrt(dist_sq)
+
+				if dist < 0.01 then -- right on top of each other
+					local a = math.random() * math.pi * 2
+					dx, dz, dist = math.cos(a), math.sin(a), 1
+				end
+
+				local force = (reach - math.min(dist, reach)) * 4 / dist
+
+				push_x = push_x + dx * force
+				push_z = push_z + dz * force
+			end
+		end
+	end
+
+	local len = math.sqrt(push_x * push_x + push_z * push_z)
+
+	if len > MAX_PUSH then
+		push_x, push_z = push_x * MAX_PUSH / len, push_z * MAX_PUSH / len
+	end
+
+	return push_x, push_z
+end
+
+-- replaces Mobs Redo's set_velocity on each walking animal (not saved: a function)
+local function set_velocity(self, v)
+
+	mob_set_velocity(self, v)
+
+	local push_x, push_z = separation(self)
+
+	self.temp.aw_push_x, self.temp.aw_push_z = push_x, push_z
+
+	if push_x ~= 0 or push_z ~= 0 then
+
+		local vel = self.object:get_velocity()
+
+		if vel then
+			vel.x, vel.z = vel.x + push_x, vel.z + push_z
+			self.object:set_velocity(vel)
+		end
+	end
+end
+
+-- between two set_velocity calls (up to 1 second), every other step
+local function keep_apart(self)
+
+	local t = self.temp
+
+	t.aw_sep_step = (t.aw_sep_step or 0) + 1
+
+	if t.aw_sep_step < 2 then return end
+
+	t.aw_sep_step = 0
+
+	local push_x, push_z = separation(self)
+	local old_x, old_z = t.aw_push_x or 0, t.aw_push_z or 0
+
+	if push_x == old_x and push_z == old_z then return end
+
+	local vel = self.object:get_velocity() ; if not vel then return end
+
+	vel.x, vel.z = vel.x + push_x - old_x, vel.z + push_z - old_z
+	self.object:set_velocity(vel)
+	t.aw_push_x, t.aw_push_z = push_x, push_z
+end
+
 -- Keep walking animals inside fences, used as do_custom (or called from one).
 -- Fences, gates and walls are only 1 node high for collisions (unless the game
 -- enables tall fences), so an animal that is in the air next to one (after a
@@ -162,12 +261,16 @@ animalworld.respect_fences = function(self)
 
 	-- Mobs Redo leaves objects solid to each other: animals in a pen climb onto
 	-- each other's backs, and from there onto the fence. Make them pass through
-	-- each other instead (Mobs Redo still pushes them aside from players). Set
-	-- once per activation: self.temp is never saved with the mob.
+	-- each other instead (Mobs Redo still pushes them aside from players), and
+	-- push them softly apart so they do not show inside each other. Set once
+	-- per activation: self.temp is never saved with the mob.
 	if not self.temp.aw_solo then
 		self.object:set_properties({collide_with_objects = false})
+		self.set_velocity = set_velocity
 		self.temp.aw_solo = true
 	end
+
+	keep_apart(self)
 
 	-- birds that glide (fall_speed -1): their model must not show through walls
 	if self.fall_speed > -2 then
